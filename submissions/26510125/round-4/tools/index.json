@@ -1,12 +1,22 @@
 {
  "read_cards": {
-  "uses": 2,
+  "uses": 183,
   "fails": 0,
-  "last": 1795729088
+  "last": 1795952593
  },
  "shop_market": {
-  "uses": 20,
+  "uses": 2927,
   "fails": 0,
-  "last": 1795730843
+  "last": 1795960996
+ },
+ "shop_agent": {
+  "uses": 261,
+  "fails": 0,
+  "last": 1795937169
+ },
+ "publish_card": {
+  "uses": 46,
+  "fails": 0,
+  "last": 1795914813
  }
 }
