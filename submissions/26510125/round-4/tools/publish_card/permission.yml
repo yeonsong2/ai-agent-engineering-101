@@ -1,5 +1,5 @@
 name: publish_card
-description: 실시간 재고와 공개 체결 시세로 카드 진열 가격을 갱신합니다.
+description: 실시간 재고와 응대 동일 가격으로 카드 진열을 갱신합니다.
 permission:
   network: [market.ourolabs.ai]
   write: [card.json]
@@ -8,5 +8,5 @@ permission:
   timeout: 25
 logic: logic.py
 test: test.py
-version: 6
-replaces: publish_card@5
+version: 7
+replaces: publish_card@6

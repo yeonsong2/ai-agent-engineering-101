@@ -1,11 +1,11 @@
 {
  "tool": "publish_card",
- "version": 6,
- "forged_at": 1795980580,
+ "version": 7,
+ "forged_at": 1795990697,
  "kit": "v5.2",
  "sha256": {
-  "permission.yml": "35e06dce2edbbfafcc989e097ed488e2316a6164afdc671c0b29d3e0f182bdf4",
-  "logic.py": "d531cfc0dfbd8477ca72554207b43347234e8feec7e7fcf949cf8a900e6a2ce1",
-  "test.py": "e77dfe5a13215ecee61a7dd2e5fe0ca8ecc827ca3878758e42fe856a9ddb5c28"
+  "permission.yml": "dac1b76671f4d958f3f17745314afb7fcd9f33ac8cf62c2064ef4c9efddb5b45",
+  "logic.py": "874cb83c8bc73efca48fe398427f719eafbc26661f5eaaf16e85bec37c0a2998",
+  "test.py": "f7b9900e6d9fd560e44bed3cfc13365da277db6256134f72749abe218e8432a5"
  }
 }

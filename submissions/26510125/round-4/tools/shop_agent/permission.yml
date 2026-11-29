@@ -1,5 +1,5 @@
 name: shop_agent
-description: 매 메시지 실시간 재고와 시세를 확인해 요청 품목별 결제서를 발급합니다.
+description: 매 메시지 실시간 재고를 조회하고 요청 품목별 결제서를 발급합니다.
 permission:
   network: [market.ourolabs.ai]
   write: [logs/talk.jsonl, holds.json]
@@ -10,5 +10,5 @@ permission:
   handles: [a2a]
 logic: logic.py
 test: test.py
-version: 14
-replaces: shop_agent@13
+version: 15
+replaces: shop_agent@14

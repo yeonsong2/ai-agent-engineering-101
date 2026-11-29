@@ -1,5 +1,5 @@
 name: post_stock
-description: 실시간 재고를 공개 체결 시세에 맞춰 5분 간격으로 수요순 게시합니다.
+description: 실시간 재고를 응대 동일 가격으로 5분 간격 게시합니다.
 permission:
   network: [market.ourolabs.ai]
   write: [forum_last.json]
@@ -8,5 +8,5 @@ permission:
   timeout: 30
 logic: logic.py
 test: test.py
-version: 4
-replaces: post_stock@3
+version: 6
+replaces: post_stock@5
