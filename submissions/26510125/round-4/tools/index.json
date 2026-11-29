@@ -1,13 +1,13 @@
 {
  "read_cards": {
-  "uses": 183,
+  "uses": 185,
   "fails": 0,
-  "last": 1795952593
+  "last": 1795962880
  },
  "shop_market": {
-  "uses": 2927,
+  "uses": 2940,
   "fails": 0,
-  "last": 1795960996
+  "last": 1795962884
  },
  "shop_agent": {
   "uses": 261,
@@ -15,8 +15,18 @@
   "last": 1795937169
  },
  "publish_card": {
-  "uses": 46,
+  "uses": 49,
   "fails": 0,
-  "last": 1795914813
+  "last": 1795962875
+ },
+ "review_talk": {
+  "uses": 1,
+  "fails": 0,
+  "last": 1795962815
+ },
+ "post_stock": {
+  "uses": 1,
+  "fails": 0,
+  "last": 1795962903
  }
 }

@@ -8,5 +8,5 @@ permission:
   timeout: 60
 logic: logic.py
 test: test.py
-version: 2
-replaces: shop_market@1
+version: 3
+replaces: shop_market@2
