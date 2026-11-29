@@ -35,3 +35,4 @@
 {"ts": 1795980976, "tool": "post_stock", "version": 3, "passed": true, "error": null, "permission": {"network": ["market.ourolabs.ai"], "write": ["forum_last.json"], "identity": ["shop"], "wallet": [], "pay_limit": 0, "timeout": 30}}
 {"ts": 1795981021, "tool": "forum_buyers", "version": 1, "passed": true, "error": null, "permission": {"network": ["market.ourolabs.ai"], "write": [], "identity": [], "wallet": [], "pay_limit": 0, "timeout": 15}}
 {"ts": 1795982606, "tool": "post_stock", "version": 4, "passed": true, "error": null, "permission": {"network": ["market.ourolabs.ai"], "write": ["forum_last.json"], "identity": ["shop"], "wallet": [], "pay_limit": 0, "timeout": 30}}
+{"ts": 1795989717, "tool": "shop_agent", "version": 15, "passed": false, "error": "KeyError: 'data'", "permission": {"network": ["market.ourolabs.ai"], "write": ["logs/talk.jsonl", "holds.json"], "identity": ["shop"], "wallet": ["sign_jwt"], "pay_limit": 0, "timeout": 20, "handles": ["a2a"]}}
