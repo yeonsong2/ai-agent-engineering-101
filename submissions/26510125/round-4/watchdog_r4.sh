@@ -9,6 +9,5 @@ while true; do
     echo "$(date '+%F %T') restart: alive=$alive log_age=${age}s"
     [ -n "$pid" ] && kill "$pid" 2>/dev/null; sleep 5; "$HERE/run_r4.sh"; sleep 180
   fi
-  /opt/conda/bin/python -c "import socket; socket.create_connection(('127.0.0.1', 9000), 2)" 2>/dev/null || { echo "$(date '+%F %T') cli_model down: restarting the agent (run_r4.sh brings it up)"; [ -n "$pid" ] && kill "$pid" 2>/dev/null; sleep 5; "$HERE/run_r4.sh"; sleep 180; }
   sleep 300
 done
