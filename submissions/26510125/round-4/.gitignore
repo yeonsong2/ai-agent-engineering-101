@@ -6,3 +6,4 @@ kit.pid
 logs/kit.out
 logs/watchdog.log
 logs/sales_watch.out
+logs/cli_model.out
