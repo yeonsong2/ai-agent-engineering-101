@@ -1,11 +1,11 @@
 {
  "tool": "post_stock",
- "version": 6,
- "forged_at": 1795991099,
+ "version": 7,
+ "forged_at": 1796058716,
  "kit": "v5.2",
  "sha256": {
-  "permission.yml": "d8556d92051ac8de9bd59b0f836ac842db0f6b71a50e2ff35142979a2490ec4e",
-  "logic.py": "5212f32fafc767e686669ceb0a7ba3a07690c22187200fd72f7a67a89046a8b0",
-  "test.py": "d7de2d034e1d283d99ac4d10e27b1ebb4cfe33384a4140eee8fc4f16a0d41e31"
+  "permission.yml": "77503c5c8faa07a6132c862eb04ccc1adc1d8ba1bcd36d1dbeeb4627cde90a01",
+  "logic.py": "c3a32c122b4add8449b623966702572df30d9b23dea589f27bc3970effb2c688",
+  "test.py": "150d600450ab70749f499635aec7fdba40b59e062ca8be7a41ac04fbfdbfdc8b"
  }
 }

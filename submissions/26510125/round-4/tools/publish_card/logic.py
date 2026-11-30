@@ -1,11 +1,9 @@
-import json,httpx,time,math,statistics,email.utils
+import json,httpx,time,math,statistics
 
 def run(args,kit):
- h={'authorization':'Bearer '+kit.token('shop'),'cache-control':'no-cache'};r=httpx.get(kit.market+'/api/inventory',headers=h,params={'_':time.time_ns()},timeout=7);r.raise_for_status();units=r.json().get('units',[])
- try:now=email.utils.parsedate_to_datetime(r.headers['date']).timestamp()
- except Exception:now=time.time()
+ h={'authorization':'Bearer '+kit.token('shop'),'cache-control':'no-cache'};r=httpx.get(kit.market+'/api/inventory',headers=h,params={'_':time.time_ns()},timeout=7);r.raise_for_status();units=r.json().get('units',[]);now=time.time()
  try:
-  x=httpx.get(kit.market+'/api/ledger',params={'after':-500},timeout=7).json();entries=x if isinstance(x,list) else x.get('entries',[])
+  x=httpx.get(kit.market+'/api/ledger',params={'after':-500,'_':time.time_ns()},timeout=7).json();entries=x if isinstance(x,list) else x.get('entries',[])
  except Exception:entries=[]
  sales={}
  for e in entries:

@@ -16,31 +16,22 @@ def run(args,kit):
  for e in entries:
   d=e.get('data',{});s=d.get('item');a=d.get('amount')
   if e.get('kind')=='settle' and isinstance(s,str) and isinstance(a,(int,float)) and a>0:sales.setdefault(s,[]).append(a)
- try:vtext=json.dumps(httpx.get(kit.market+'/api/village',timeout=5).json(),ensure_ascii=False)
- except Exception:vtext=''
- terms=['두부','된장','계란','달걀','채소','우유','쌀','고등어','생선','차','김치','커피','국수','라면','휴지']
- grouped={}
- for u in units:
-  exp=u.get('expires_at');cap=u.get('list_price',0);low=math.ceil((u.get('cost',0)+210)/.99)
-  if (exp and exp<=now) or not cap or low>=cap:continue
-  med=statistics.median(sales[u['sku']]) if u['sku'] in sales else cap*.65
-  near=bool(u.get('grade')=='C' or (exp and exp-now<86400))
-  target=math.ceil(max(low*1.05,med*.6)) if near else math.ceil(med*(.90 if u.get('grade')=='B' and u['sku'] in sales else .97 if u['sku'] in sales else 1))
-  p=min(cap-1,max(low,target));hours=math.floor((exp-now)/3600) if exp else None
-  key=(u['sku'],u['grade'],p,near)
-  if key not in grouped:grouped[key]=[u,0,hours]
-  grouped[key][1]+=1
-  if hours is not None:grouped[key][2]=min(grouped[key][2],hours)
+ wanted=[('G08f8a849','쌀5kg'),('Gab7c8b3d','계란20구'),('G0746760c','둥굴레차'),('G159be1f8','취나물')]
  rows=[]
- for (sku,grade,p,near),(u,count,hours) in grouped.items():
-  name=u['name'];matched=[t for t in terms if t in name];score=max([vtext.count(t) for t in matched] or [0]);short=name if len(name)<=19 else name[:19]+'…'
-  row=f"{'알뜰/임박 ' if near else ''}{short}({sku}) {grade} {p:,}({str(hours)+'시간' if hours is not None else '기한없음'}·{count}개)"
-  rows.append((near,-score,-len(sales.get(sku,[])),p,sku,row))
- rows.sort();prefix='[yeonsong2] ';suffix=' · 여러 품목 말씀하시면 품목마다 결제서 · buy에 yeonsong2';chosen=[];seen=set()
- for near,score,volume,p,sku,row in rows:
-  if (sku,near) in seen:continue
-  if len(prefix+' · '.join(chosen+[row])+suffix)<=2000:chosen.append(row);seen.add((sku,near))
- text=prefix+' · '.join(chosen)+suffix
+ for sku,label in wanted:
+  candidates=[]
+  for u in units:
+   if u.get('sku')!=sku:continue
+   exp=u.get('expires_at');cap=u.get('list_price',0);low=math.ceil((u.get('cost',0)+210)/.99)
+   if (exp and exp<=now) or not cap or low>=cap:continue
+   med=statistics.median(sales[sku]) if sku in sales else cap*.65
+   near=bool(u.get('grade')=='C' or (exp and exp-now<86400))
+   target=math.ceil(max(low*1.05,med*.6)) if near else math.ceil(med*(.90 if u.get('grade')=='B' and sku in sales else .97 if sku in sales else 1))
+   p=min(cap-1,max(low,target));hours=math.floor((exp-now)/3600) if exp else None
+   candidates.append((p,u.get('grade','?'),hours,near))
+  if candidates:
+   p,grade,hours,near=min(candidates,key=lambda x:x[0]);rows.append(f"{'임박' if near else ''}{label} {grade} {p:,}({str(hours)+'시간' if hours is not None else '기한없음'})")
+ text='[yeonsong2] '+' · '.join(rows)+' · buy에 yeonsong2' if rows else '[yeonsong2] 현재 주력 품목 재고 없음 · buy에 yeonsong2'
  r=httpx.post(kit.market+'/api/forum',headers=h,json={'text':text},timeout=10)
  if r.status_code==200:
   with open('forum_last.json','w') as f:json.dump({'time':time.time()},f)
