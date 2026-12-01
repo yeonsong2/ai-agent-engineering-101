@@ -5,7 +5,7 @@ log lists every URL it joined with). The kit itself does not see a sale: the cus
 import json, re, time, urllib.request
 from pathlib import Path
 
-OUT, KIT = Path("logs/sales.jsonl"), Path("logs/kit.out")
+OUT, KIT = Path("logs/sales.jsonl"), Path("logs/agent-kit.log")   # agent-kit.log persists across restarts; kit.out is reset by run_r4.sh
 
 
 def my_urls():
