@@ -21,7 +21,8 @@ for sku, grade, price in units:
     m = med.get((sku, grade)); by[grade] += 1
     if m: val += statistics.median(m) * 0.964
     else: val += int(price.replace(',', '')) * 0.964; nomed += 1
-log = open('logs/agent-kit.log', errors='ignore').read()
-cash = re.findall(r'잔고는 (\d+)만', log); cash = int(cash[-1]) * 10000 if cash else None
-print(f"stock (card.json): {len(units)} units {dict(by)} | stock value Σ(grade median×0.964) {val:,.0f} ({nomed} priced by listing) | cash (agent's last note) {cash:,} | clearance value {cash + val:,.0f}" if cash else f"stock {len(units)} value {val:,.0f}; cash unknown")
+req = urllib.request.Request('https://rpc-testnet.maroo.io', data=json.dumps({"jsonrpc": "2.0", "id": 1, "method": "eth_getBalance",
+      "params": ['0x9BFA3bC11896f64439Cc6470861DA9b01a2f11B8', 'latest']}).encode(), headers={"content-type": "application/json", "user-agent": "Mozilla/5.0"})
+cash = int(json.load(urllib.request.urlopen(req, timeout=30))['result'], 16) // 1000000000000000   # the shop's credits live on chain (1 credit = 1e15 wei)
+print(f"stock (card.json): {len(units)} units {dict(by)} | stock value Σ(grade median×0.964) {val:,.0f} ({nomed} priced by listing) | cash (chain) {cash:,} | clearance value {cash + val:,.0f}" if cash else f"stock {len(units)} value {val:,.0f}; cash unknown")
 with open('logs/stock_value.jsonl', 'a') as f: f.write(json.dumps({'ts': int(now), 'units': len(units), 'grades': dict(by), 'stock_value': int(val), 'cash': cash}) + '\n')
