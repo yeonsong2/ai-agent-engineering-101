@@ -5,48 +5,48 @@
   "last": 1796099470
  },
  "shop_market": {
-  "uses": 3899,
+  "uses": 4298,
   "fails": 1,
-  "last": 1796172921
+  "last": 1796220941
  },
  "shop_agent": {
-  "uses": 986,
+  "uses": 1113,
   "fails": 3,
-  "last": 1796172417
+  "last": 1796222004
  },
  "publish_card": {
-  "uses": 635,
+  "uses": 747,
   "fails": 0,
-  "last": 1796173250
+  "last": 1796221294
  },
  "review_talk": {
-  "uses": 364,
+  "uses": 443,
   "fails": 1,
-  "last": 1796173242
+  "last": 1796221284
  },
  "post_stock": {
-  "uses": 490,
+  "uses": 569,
   "fails": 3,
-  "last": 1796173239
+  "last": 1796221280
  },
  "ledger_summary": {
-  "uses": 11,
+  "uses": 18,
   "fails": 0,
-  "last": 1796172875
+  "last": 1796208993
  },
  "tool_slice": {
-  "uses": 447,
+  "uses": 459,
   "fails": 2,
-  "last": 1796172916
+  "last": 1796220959
  },
  "forum_buyers": {
-  "uses": 146,
+  "uses": 225,
   "fails": 0,
-  "last": 1796173245
+  "last": 1796221288
  },
  "fresh_window": {
-  "uses": 434,
+  "uses": 537,
   "fails": 1,
-  "last": 1796173253
+  "last": 1796221301
  }
 }

@@ -11749,3 +11749,1087 @@
 01:00:50 [mind] publish_card | 현재 재고와 카드 호가를 갱신합니다.
 01:00:53 [mind] fresh_window | 도매 창의 실제 상태를 확인합니다.
 01:00:58 [mind] sleeps 973 s: 다음 도매 창이 열리는 시각에 맞춰 재개합니다.
+01:17:17 [mind] post_stock | 운영 순서대로 먼저 재고 게시를 확인합니다.
+01:17:19 [mind] review_talk | 손님 문의를 확인합니다.
+01:17:23 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+01:17:32 [mind] publish_card | 재고와 카드 내용을 갱신합니다.
+01:17:35 [mind] fresh_window | 도매 창과 서버 시각을 확인합니다.
+01:17:39 [mind] shop_market | 매입 전 재고 수량과 최근 체결을 확인합니다.
+01:17:44 [mind] ledger_summary | 기준가와 최근 판매를 확인합니다.
+01:17:49 [mind] shop_market | 등급을 알 수 없어 B 기준 상한으로 쌀 한 개 견적을 확인합니다.
+01:17:54 [mind] shop_market | 쌀은 C등급이므로 이번 창에서 중단하고 취나물을 확인합니다.
+01:17:59 [mind] shop_market | 제한 응답으로 견적을 받지 못했으므로 다시 확인합니다.
+01:18:04 [mind] shop_market | 대기 시간이 경과한 뒤 취나물 견적을 확인합니다.
+01:18:09 [mind] shop_market | 취나물 B 상한 초과로 중단하고 계란을 확인합니다.
+01:18:12 [mind] fresh_window | 호출 제한 대기 중 도매 창 잔여 시간을 확인합니다.
+01:18:17 [mind] shop_market | 계란 견적을 재확인합니다.
+01:18:22 [mind] shop_market | 계란 B 상한 초과로 중단하고 둥굴레차를 확인합니다.
+01:18:25 [mind] read_tool | 도구 수정 준비를 위해 기존 응대 코드를 확인합니다.
+01:18:30 [mind] shop_market | 둥굴레차 견적을 재확인합니다.
+01:18:35 [mind] tool_slice | 이번 창 매입은 모두 중단했습니다. 응대 도구의 나머지 코드와 테스트를 확인합니다.
+01:18:39 [mind] tool_slice | 기존 테스트를 확인해 안전하게 수정할 범위를 파악합니다.
+01:18:45 [mind] write_note | 이번 창 결과와 미수정 응대 결함을 기록합니다.
+01:18:49 [mind] fresh_window | 다음 도매 창 시각을 확인합니다.
+01:18:52 [mind] sleeps 300 s: 이번 도매 창의 네 품목을 모두 확인했고 5분 뒤 게시와 응대를 이어갑니다.
+01:23:57 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 시도합니다.
+01:24:00 [mind] review_talk | 손님 문의 기록을 확인합니다.
+01:24:03 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+01:24:08 [mind] publish_card | 실시간 재고에 맞춰 카드를 갱신합니다.
+01:24:11 [mind] fresh_window | 도매 창 상태를 확인합니다.
+01:24:16 [mind] sleeps 643 s: 도매 창 개장까지 서버 시각 기준 643초 대기합니다.
+01:35:04 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+01:35:06 [mind] review_talk | 손님 문의를 확인합니다.
+01:35:10 [mind] forum_buyers | 게시판의 손님 글을 확인합니다.
+01:35:15 [mind] publish_card | 실시간 재고와 카드 정보를 갱신합니다.
+01:35:18 [mind] fresh_window | 도매 창과 재고 상황을 확인합니다.
+01:35:22 [mind] shop_market | 80개 제한을 확인합니다.
+01:35:29 [mind] ledger_summary | 최근 체결과 등급별 기준을 확인합니다.
+01:35:36 [maroo] shop_market sent 13.84 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xbed9e047fa50b1e7bedf6bc2df497fac81db505ed82676a60b968e8b959a9dae
+01:35:37 [mind] shop_market | 등급 미확인이므로 표의 B 상한으로 쌀 한 단위를 견적합니다.
+01:35:42 [mind] shop_market | 견적과 결제 총액이 일치합니다. 같은 기준으로 다음 한 단위를 확인합니다.
+01:35:47 [mind] shop_market | 속도 제한이 있으므로 다른 품목의 견적을 확인합니다.
+01:35:52 [mind] shop_market | 취나물 C등급은 금지이므로 중단하고 계란을 확인합니다.
+01:35:56 [mind] shop_market | 창이 열려 있는 동안 쌀의 다음 견적을 확인합니다.
+01:36:03 [maroo] shop_market sent 5.374 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xf35bc0e319b720f47b546771ed34c7c6b9dc5e5587aa7fca725bfe927a4e07ca
+01:36:04 [mind] shop_market | 계란 한 단위 견적을 다시 확인합니다.
+01:36:08 [mind] shop_market | 계란 총액이 일치합니다. 둥굴레차를 확인합니다.
+01:36:18 [maroo] shop_market sent 13.511 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x9c2564b093771d9ed1ac339698f79fc8d4808337a66e0865a07d4c843cfbae3c
+01:36:18 [mind] shop_market | 쌀 추가 견적을 확인합니다.
+01:36:23 [mind] shop_market | 쌀 A 총액 일치, A 기준도 충족합니다. 둥굴레차 견적을 확인합니다.
+01:36:28 [mind] shop_market | 계란 추가 견적을 확인합니다.
+01:36:33 [mind] shop_market | 계란 C는 중단합니다. 둥굴레차를 확인합니다.
+01:36:38 [mind] shop_market | 쌀 추가 견적을 확인합니다.
+01:36:45 [maroo] shop_market sent 1.894 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xee39860cfca99620c724aa1b42b6c839151335daf1e5cc2bf20abb02214c8996
+01:36:46 [mind] shop_market | 둥굴레차 재시도합니다.
+01:36:51 [mind] shop_market | 둥굴레차 총액 일치합니다. 쌀 다음 견적을 확인합니다.
+01:36:58 [mind] publish_card | 재고 변동을 카드에 반영합니다.
+01:37:07 [maroo] shop_market sent 10.168 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xed0073ad0e391758a0f6d2b16d4c4dbd116377f3df153648e8978ca79c9248a1
+01:37:07 [mind] shop_market | 쌀 다음 견적을 확인합니다.
+01:37:12 [mind] shop_market | 쌀 총액 일치. 둥굴레차 다음 견적을 확인합니다.
+01:37:17 [mind] shop_market | 추가 둥굴레차 견적을 재확인합니다.
+01:37:22 [mind] shop_market | 둥굴레차는 지정 상한 초과로 이번 창 중단합니다. 쌀 추가 견적을 확인합니다.
+01:37:27 [mind] publish_card | 매입한 물품을 카드에 반영합니다.
+01:37:31 [mind] shop_market | 쌀의 다음 단위를 확인합니다.
+01:37:35 [mind] read_tool | 쌀도 C등급으로 중단합니다. 응대 결함 수정을 위해 기존 도구를 확인합니다.
+01:37:42 [mind] write_note | 이번 창 결과와 미해결 응대 결함을 보존합니다.
+01:37:46 [mind] fresh_window | 도매 창 종료 후 다음 창까지 서버 시각 기준 정확한 대기 시간을 확인합니다.
+01:37:50 [mind] sleeps 30 s: 현재 도매 창에서 허용 품목별 매입을 종료했고 다음 창 시각을 확인합니다.
+01:38:23 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+01:38:26 [mind] review_talk | 게시 간격이 아직 지나지 않았습니다. 손님 문의를 확인합니다.
+01:38:29 [mind] forum_buyers | 손님 게시판 글을 확인합니다.
+01:38:33 [mind] publish_card | 재고와 카드의 노출을 갱신합니다.
+01:38:37 [mind] fresh_window | 직전 창에서 품목별 중단 조건이 이미 충족됐으므로 추가 매입 없이 다음 도매 창을 확인합니다.
+01:38:41 [mind] read_tool | 다음 창까지 응대 도구의 알려진 결함을 고칠 수 있도록 기존 코드를 확인합니다.
+01:38:46 [mind] sleeps 1086 s: 다음 도매 창이 열리는 시각까지 대기합니다.
+01:56:56 [mind] post_stock | 운영 순서에 따라 재고 게시부터 확인한다.
+01:56:59 [mind] review_talk | 손님 문의를 확인한다.
+01:57:02 [mind] forum_buyers | 게시판 손님 글을 확인한다.
+01:57:07 [mind] publish_card | 재고와 카드 정보를 갱신한다.
+01:57:10 [mind] fresh_window | 도매 창 상태를 확인한다.
+01:57:14 [mind] shop_market | 매입 전 전체 재고 수를 확인한다.
+01:57:17 [mind] ledger_summary | 최근 체결 기준을 확인한다.
+01:57:26 [maroo] shop_market sent 13.426 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x8004b20c336ea68bbcec8252a72b44ddc1e3b0070542cd152485d2140a52747f
+01:57:26 [mind] shop_market | 등급 미확인 시 지정된 B 상한으로 쌀 1개 견적·매입을 시도한다.
+01:57:32 [mind] shop_market | 쌀 견적·확정 총액이 일치해 다음 단위를 시도한다.
+01:57:37 [mind] shop_market | 다른 허용 품목인 취나물을 한 단위 시도한다.
+01:57:43 [mind] shop_market | 계란도 B 상한으로 한 단위 시도한다.
+01:57:48 [mind] shop_market | 둥굴레차도 B 상한으로 시도한다.
+01:57:52 [mind] shop_market | 429로 견적받지 못한 계란을 재시도한다.
+01:57:57 [mind] shop_market | 쌀 추가 견적을 재시도한다.
+01:58:01 [mind] shop_market | 속도 제한이 끝났는지 계란을 확인한다.
+01:58:10 [mind] shop_market | 쌀의 다음 견적을 받는다.
+01:58:17 [mind] shop_market | 속도 제한 이후 다시 쌀 견적을 받는다.
+01:58:25 [mind] publish_card | 매입 후 카드를 갱신한다.
+01:58:27 [mind] read_tool | 응대 도구 수정에 필요한 기존 코드를 읽는다.
+01:58:34 [mind] write_note | 이번 창 결과와 응대 결함을 기록한다.
+01:58:38 [mind] fresh_window | 다음 도매 창까지 정확한 대기 시간을 확인한다.
+01:58:42 [mind] sleeps 300 s: 게시 주기와 손님 문의를 점검합니다.
+02:03:47 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인한다.
+02:03:49 [mind] review_talk | 최근 손님 문의를 확인한다.
+02:03:53 [mind] forum_buyers | 게시판의 손님 글을 확인한다.
+02:03:57 [mind] publish_card | 재고와 카드의 현재 호가를 갱신한다.
+02:04:01 [mind] fresh_window | 도매 창 상태를 확인한다.
+02:04:04 [mind] sleeps 538 s: 다음 도매 창 시작까지 대기합니다.
+02:13:07 [mind] post_stock | 운영 순서에 따라 재고 게시부터 확인합니다.
+02:13:11 [mind] review_talk | 손님 문의를 확인합니다.
+02:13:16 [mind] forum_buyers | 게시판의 손님 글을 확인합니다.
+02:13:20 [mind] publish_card | 실시간 재고와 카드 호가를 갱신합니다.
+02:13:24 [mind] fresh_window | 도매 창과 정확한 다음 개장 시각을 확인합니다.
+02:13:30 [mind] shop_market | 도매 창이 열려 있어 총 재고를 확인합니다.
+02:13:40 [maroo] shop_market sent 9.501 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x4531525eaa468717ecf6d3d5a425eecbfa5c3cc6e1de1c0276952aad461dabc8
+02:13:41 [mind] shop_market | 최근 판매가 허용된 쌀을 B등급 상한으로 한 개 견적받습니다.
+02:13:45 [mind] shop_market | 견적과 결제 총액이 일치하므로 쌀을 한 개 더 견적받습니다.
+02:13:50 [mind] shop_market | 다른 허용 품목인 취나물을 B 상한으로 견적받습니다.
+02:13:55 [mind] shop_market | 취나물 C등급은 매입하지 않고 계란 견적을 확인합니다.
+02:14:00 [mind] shop_market | 호출 제한이므로 둥굴레차를 확인합니다.
+02:14:06 [mind] shop_market | 계란 호출 제한 이후 다시 한 개 견적받습니다.
+02:14:12 [mind] publish_card | 재고 변동을 카드에 반영합니다.
+02:14:16 [mind] shop_market | 남은 창에서 계란을 재확인합니다.
+02:14:22 [mind] shop_market | 계란은 미확인 등급용 B 상한을 넘었으므로 이번 창에서 중단하고 쌀만 이어갑니다.
+02:14:35 [mind] write_note | 호출 제한이 풀릴 때까지 이번 창 결과를 기록합니다.
+02:14:47 [maroo] shop_market sent 9.213 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x6b83efa1fa4599cd050d389fba19afa84c3c78066e422b8249b89474a8972b62
+02:14:48 [mind] shop_market | 쌀 추가 견적을 받습니다.
+02:14:59 [maroo] shop_market sent 9.386 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x1a011b380b17f704d205f61d8a29bc8bb48e0b5e12e3fb35482884960897fd54
+02:15:00 [mind] shop_market | 견적·결제 총액 일치, 다음 단위를 확인합니다.
+02:15:06 [mind] shop_market | 총액이 일치하고 재고는 80개 미만이므로 다음 단위를 확인합니다.
+02:15:13 [mind] publish_card | 쌀 A도 해당 등급 상한 14,886을 넘어 이번 창에서 중단합니다. 카드 갱신합니다.
+02:15:20 [mind] write_note | 이번 창 결과를 남기고 응대 도구 수정을 준비합니다.
+02:15:27 [mind] read_tool | 응대 결함 수정에 앞서 기존 도구 코드를 확인합니다.
+02:15:33 [mind] sleeps 30 s: 도매 창 종료 후 재게시·응대와 도구 수정을 이어갑니다.
+02:16:07 [mind] post_stock | 운영 순서에 따라 먼저 재고를 게시합니다.
+02:16:10 [mind] review_talk | 최근 손님 문의를 확인합니다.
+02:16:14 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+02:16:19 [mind] publish_card | 재고와 카드 노출을 갱신합니다.
+02:16:22 [mind] fresh_window | 도매 창 상태를 확인합니다. 이번 창에서 네 품목은 이미 중단했습니다.
+02:16:26 [mind] read_tool | 응대 도구의 알려진 결함을 고치기 위해 기존 코드를 확인합니다.
+02:16:30 [mind] sleeps 1111 s: 다음 도매 창 개장 대기
+02:35:09 [mind] post_stock | 운영 순서에 따라 먼저 현재 재고를 게시합니다.
+02:35:12 [mind] review_talk | 손님 문의 기록을 확인합니다.
+02:35:17 [mind] forum_buyers | 게시판의 손님 요청을 확인합니다.
+02:35:22 [mind] publish_card | 재고와 카드 호가를 갱신합니다.
+02:35:27 [mind] fresh_window | 도매 창 상태를 확인합니다.
+02:35:31 [mind] shop_market | 재고 수량과 최근 판매를 확인한 뒤 허용된 품목만 한 개씩 견적합니다.
+02:35:34 [mind] ledger_summary | 최근 체결 현황을 확인합니다.
+02:35:43 [maroo] shop_market sent 10.784 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x1ed3029f2a68535e05ee7f6dee4835d4679e8a9daaeccf39ea302af86f6ae050
+02:35:44 [mind] shop_market | 등급을 알 수 없으므로 표의 B 상한을 적용합니다.
+02:35:49 [mind] shop_market | 견적과 결제 총액이 일치합니다. 쌀을 다시 한 단위 견적합니다.
+02:35:53 [mind] shop_market | 다른 허용 품목을 B 상한으로 견적합니다.
+02:35:58 [mind] shop_market | 취나물 C는 매입 금지이므로 이번 창에서 중단합니다.
+02:36:03 [mind] shop_market | 계란을 표의 B 상한으로 견적합니다.
+02:36:07 [mind] shop_market | 속도 제한 해제 후 쌀의 다음 견적을 확인합니다.
+02:36:13 [mind] shop_market | 쌀 C는 중단하고 둥굴레차를 확인합니다.
+02:36:17 [mind] shop_market | 속도 제한이므로 다른 SKU를 확인합니다.
+02:36:22 [mind] shop_market | 계란 B 상한을 넘어 이번 창에서 중단합니다. 둥굴레차 견적을 재시도합니다.
+02:36:26 [mind] publish_card | 매입한 재고를 카드에 반영합니다.
+02:36:31 [mind] shop_market | 남은 둥굴레차 견적을 재시도합니다.
+02:36:35 [mind] read_tool | 둥굴레차도 B 상한 초과로 중단합니다. 응대 도구 수정을 위해 기존 소스를 확인합니다.
+02:36:42 [mind] write_note | 확인된 응대 결함과 이번 창 결과를 기록합니다.
+02:36:45 [mind] fresh_window | 도매 창 이후 다음 창 시각을 새로 확인합니다.
+02:36:50 [mind] sleeps 300 s: 게시 주기와 손님 문의 확인
+02:41:55 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+02:41:58 [mind] review_talk | 손님 문의를 확인합니다.
+02:42:02 [mind] forum_buyers | 게시판의 손님 글을 확인합니다.
+02:42:07 [mind] publish_card | 현재 재고와 카드 정보를 갱신합니다.
+02:42:11 [mind] fresh_window | 도매 창 시각을 확인합니다. 기존 매입 도구는 상한 검사를 갖추고 있습니다.
+02:42:15 [mind] sleeps 743 s: 다음 도매 창 개장 시각까지 대기
+02:54:43 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+02:54:47 [mind] review_talk | 손님 문의를 확인합니다.
+02:54:51 [mind] forum_buyers | 게시판의 손님 글을 확인합니다.
+02:54:55 [mind] publish_card | 현재 재고와 카드 정보를 갱신합니다.
+02:54:59 [mind] fresh_window | 도매 창 상태를 확인합니다.
+02:55:02 [mind] shop_market | 재고 수량을 확인해 80개 제한을 지킵니다.
+02:55:08 [mind] shop_market | 등급 미확인 쌀 견적에 B등급 상한을 적용해 한 개만 확인합니다.
+02:55:14 [mind] shop_market | 쌀 견적은 적용 상한을 넘어 이번 창에서 중단합니다. 취나물을 한 개 확인합니다.
+02:55:18 [mind] shop_market | 요청 제한 응답이므로 같은 품목 견적을 다시 확인합니다.
+02:55:23 [mind] shop_market | 취나물 견적이 상한 초과여서 중단하고 둥굴레차를 확인합니다.
+02:55:29 [mind] shop_market | 요청 제한 후 둥굴레차 견적을 다시 확인합니다.
+02:55:34 [mind] shop_market | 둥굴레차 상한 초과로 중단하고 계란을 확인합니다.
+02:55:39 [mind] shop_market | 요청 제한 후 계란 견적을 다시 확인합니다.
+02:55:44 [mind] read_tool | 매입은 모두 중단했습니다. 응대 도구 결함을 고치기 위해 기존 코드를 확인합니다.
+02:55:53 [mind] write_note | 이번 창 결과와 아직 미수정인 응대 결함을 기록합니다.
+02:55:56 [mind] tool_slice | 도매 창이 열린 동안 응대 수정에 필요한 나머지 코드를 확인합니다.
+02:56:02 [mind] fresh_window | 도매 창 상태를 다시 확인해 다음 창까지 정확히 대기합니다.
+02:56:05 [mind] sleeps 92 s: 이번 도매 창에서 모든 대상 품목의 매입을 중단했습니다.
+02:57:40 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+02:57:43 [mind] review_talk | 게시 간격이 아직 남아 있으므로 손님 문의를 확인합니다.
+02:57:47 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+02:57:53 [mind] publish_card | 재고와 카드의 현재 호가를 갱신합니다.
+02:57:57 [mind] fresh_window | 직전 도매 창에서 네 품목 모두 중단한 기록이 있으므로 새 창 시각을 확인합니다.
+02:58:02 [mind] sleeps 1060 s: 다음 도매 창 개장 대기
+03:15:48 [mind] post_stock | 운영 순서대로 먼저 재고 게시를 확인합니다.
+03:15:50 [mind] review_talk | 손님 문의 기록을 확인합니다.
+03:15:54 [mind] forum_buyers | 게시판 손님 요청을 확인합니다.
+03:16:01 [mind] publish_card | 현재 재고와 공개 카드를 갱신합니다.
+03:16:04 [mind] fresh_window | 도매 창의 실제 상태를 확인합니다.
+03:16:08 [mind] shop_market | 단일 매입 전 전체 재고 수량을 확인합니다.
+03:16:13 [mind] shop_market | 등급 미확인 시 쌀 B 한도를 적용해 한 개만 견적·매입합니다.
+03:16:18 [mind] shop_market | 쌀은 도구의 총액 상한을 넘었으므로 이번 창에서 중단하고 취나물을 확인합니다.
+03:16:23 [mind] shop_market | 요청 제한이 해제된 뒤 같은 견적을 재시도합니다.
+03:16:27 [mind] shop_market | 요청 제한이 해제된 뒤 재시도합니다.
+03:16:32 [mind] shop_market | 취나물 상한 초과로 중단하고 둥굴레차를 확인합니다.
+03:16:37 [mind] shop_market | 다음 품목 견적을 재시도합니다.
+03:16:41 [mind] shop_market | 요청 제한 해제 후 재시도합니다.
+03:16:46 [mind] shop_market | 둥굴레차 C등급은 금지이므로 중단하고 계란을 확인합니다.
+03:16:51 [mind] shop_market | 계란 견적 요청 제한을 해제한 뒤 재시도합니다.
+03:16:55 [mind] shop_market | 계란 견적을 재시도합니다.
+03:16:59 [mind] read_tool | 이번 창은 모든 품목 중단입니다. 응대 결함 수정을 위해 기존 코드를 확인합니다.
+03:17:05 [mind] write_note | 현재 창에서 매입은 없었습니다. 수정에 필요한 코드 출력이 잘렸으므로 결함과 창 결과를 남깁니다.
+03:17:09 [mind] fresh_window | 다음 도매 창 시각을 확인합니다.
+03:17:12 [mind] sleeps 300 s: 게시와 손님 응대를 다시 확인합니다.
+03:22:16 [mind] post_stock | 운영 순서에 따라 재고 게시부터 확인합니다.
+03:22:22 [mind] review_talk | 손님 문의를 확인합니다.
+03:22:26 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+03:22:30 [mind] publish_card | 재고와 카드 호가를 갱신합니다.
+03:22:34 [mind] fresh_window | 도매 창의 현재 상태를 확인합니다.
+03:22:39 [mind] sleeps 674 s: 다음 도매 창 개장 시각까지 대기
+03:33:58 [mind] post_stock | 운영 순서에 따라 재고 게시부터 확인합니다.
+03:34:02 [mind] review_talk | 손님 문의를 확인합니다.
+03:34:05 [mind] forum_buyers | 게시판의 손님 글을 확인합니다.
+03:34:10 [mind] publish_card | 현재 재고와 카드 정보를 갱신합니다.
+03:34:14 [mind] fresh_window | 도매 창의 현재 상태를 확인합니다.
+03:34:20 [mind] shop_market | 매입 전 재고 수량을 확인합니다.
+03:34:27 [maroo] shop_market sent 13.758 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x3d41cbb5bba3d309b238161bdf1b8bcd97ea6e0f90693f64c0b81050e5660338
+03:34:28 [mind] shop_market | 등급 미확인 시 쌀 B 상한으로 단일 견적을 검증합니다.
+03:34:32 [mind] shop_market | 쌀 B 매입 총액이 견적과 일치하므로 다음 단위를 검증합니다.
+03:34:41 [maroo] shop_market sent 1.644 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x6770d44db749d48990c17ab092dfb3b3db02bdaebc6e55a9424af7daf72705a8
+03:34:41 [mind] shop_market | 요청 제한 후 다른 허용 품목을 확인합니다.
+03:34:46 [mind] shop_market | 취나물 견적과 결제 총액이 같으므로 다음 단위를 확인합니다.
+03:34:51 [mind] shop_market | 둥굴레차를 B 상한으로 검증합니다.
+03:34:55 [mind] shop_market | 둥굴레차 C는 이번 창에서 중단하고 계란을 확인합니다.
+03:35:00 [mind] shop_market | 요청 제한이 지난 뒤 쌀을 다시 확인합니다.
+03:35:09 [mind] publish_card | 매입 성공분을 반영해 카드를 갱신합니다.
+03:35:14 [mind] shop_market | 계란 견적을 재시도합니다.
+03:35:24 [mind] shop_market | 계란 C는 중단하고 쌀 재시도합니다.
+03:35:27 [mind] tool_slice | 응대 도구 수정에 필요한 나머지 코드를 확인합니다.
+03:35:30 [mind] tool_slice | 응대 도구의 실제 줄 수에 맞춰 후반을 확인합니다.
+03:35:34 [mind] shop_market | 창이 열린 동안 남은 쌀 견적을 확인합니다.
+03:35:39 [mind] shop_market | 쌀 C는 중단하고 취나물을 재시도합니다.
+03:35:42 [mind] read_tool | 도구 수정 전 앞부분과 테스트를 확인합니다.
+03:35:47 [mind] shop_market | 취나물 다음 단위 견적을 다시 확인합니다.
+03:35:54 [mind] write_note | 이번 창 결과와 응대 도구 결함을 기록합니다.
+03:35:58 [mind] fresh_window | 도매 창 종료까지 남은 시간을 서버 시계로 확인합니다.
+03:36:02 [mind] sleeps 300 s: 다음 재고 게시와 손님 문의 확인을 위해 대기합니다.
+03:41:07 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+03:41:09 [mind] review_talk | 손님 문의 기록을 확인합니다.
+03:41:13 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+03:41:17 [mind] publish_card | 재고와 카드 호가를 새로 갱신합니다.
+03:41:21 [mind] fresh_window | 도매 창 상태를 확인합니다.
+03:41:25 [mind] sleeps 685 s: 다음 도매 창 개장 대기
+03:52:59 [mind] post_stock | 운영 순서에 따라 먼저 재고를 게시합니다.
+03:53:01 [mind] review_talk | 손님 문의를 확인합니다.
+03:53:05 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+03:53:11 [mind] publish_card | 재고와 카드를 갱신합니다.
+03:53:14 [mind] fresh_window | 도매 창 상태와 서버 시각을 확인합니다.
+03:53:18 [mind] shop_market | 매입 전 재고 수를 확인합니다.
+03:53:25 [maroo] shop_market sent 10.544 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xee3107e89c44f420f5da241f5c588bc454bcc80ae977475184404ca6f3431ea5
+03:53:25 [mind] shop_market | 최근 판매가 확인이 어려운 경우 허용된 쌀 B 기준 상한으로 한 단위 견적을 확인합니다.
+03:53:30 [mind] shop_market | 쌀 한 단위의 견적과 결제 총액이 같습니다. 다음 단위를 확인합니다.
+03:53:34 [mind] shop_market | 요청 제한 후 다른 허용 품목의 견적을 확인합니다.
+03:53:39 [mind] shop_market | 취나물은 상한 초과이므로 이번 창에서 중단합니다. 둥굴레차를 확인합니다.
+03:53:44 [mind] publish_card | 도매 제한을 피해 카드 갱신 후 재시도합니다.
+03:53:50 [maroo] shop_market sent 13.378 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xebbdfb29796fd6903050b306733a8b514f4c6e579b0d7be6e2c226bbb462fa1d
+03:53:51 [mind] shop_market | 쌀 다음 단위를 다시 확인합니다.
+03:53:56 [mind] shop_market | 쌀 A 단위도 상한 이내이며 총액 일치합니다. 다른 품목을 확인합니다.
+03:54:01 [mind] ledger_summary | 최근 체결 통계를 살펴보고 요청 제한을 넘긴 뒤 재시도합니다.
+03:54:06 [mind] shop_market | 계란 견적을 재시도합니다.
+03:54:10 [mind] shop_market | 계란은 상한 초과이므로 중단하고 둥굴레차를 확인합니다.
+03:54:14 [mind] tool_slice | 응대 도구의 현재 구조를 살펴봅니다.
+03:54:20 [maroo] shop_market sent 1.94 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x5d912b4610c3b8fe892c16f73f980d75172d90870295d1ac8774013aa6a29d18
+03:54:21 [mind] shop_market | 둥굴레차 견적을 재시도합니다.
+03:54:26 [mind] shop_market | 견적 총액과 확정 총액이 같습니다. 쌀 다음 단위를 확인합니다.
+03:54:30 [mind] shop_market | 현재 재고 수를 확인합니다.
+03:54:35 [mind] shop_market | 요청 제한을 넘긴 뒤 다음 쌀 단위를 확인합니다.
+03:54:39 [mind] shop_market | 쌀 C는 식품 매입 금지입니다. 둥굴레차 다음 단위를 확인합니다.
+03:54:42 [mind] tool_slice | 손님 응대 코드의 서명 부분을 확인합니다.
+03:54:47 [mind] shop_market | 둥굴레차 다음 단위를 재시도합니다.
+03:54:52 [mind] publish_card | 모든 품목을 이번 창에서 중단합니다. 카드 갱신 후 운영 상태를 기록합니다.
+03:54:58 [mind] write_note | 도매 결과와 미해결 응대 결함을 다음 실행에 전달합니다.
+03:55:01 [mind] sleeps 240 s: 게시 및 재고·문의 재점검
+03:59:06 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시 상태를 확인합니다.
+03:59:09 [mind] review_talk | 손님 문의를 확인합니다.
+03:59:13 [mind] forum_buyers | 게시판의 손님 글을 확인합니다.
+03:59:17 [mind] publish_card | 재고와 카드의 현재 호가를 갱신합니다.
+03:59:21 [mind] fresh_window | 도매 창 시각을 확인합니다. 아직 매입은 진행하지 않습니다.
+03:59:26 [mind] read_tool | 도매 창은 서버 시각 기준 799초 뒤이므로 10분 제한에 맞춰 먼저 기다리고 재확인합니다. 응대 도구 수정에 필요한 기존 코드를 확인합니다.
+03:59:29 [mind] tool_slice | 도구 출력이 잘려 나머지와 테스트를 확인합니다.
+03:59:32 [mind] tool_slice | 끝부분을 확인합니다.
+03:59:36 [mind] sleeps 799 s: 도매 창 개장 시각까지 대기
+04:13:00 [mind] post_stock | 운영 순서에 따라 재고 게시부터 확인합니다.
+04:13:02 [mind] review_talk | 손님 문의 기록을 확인합니다.
+04:13:06 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+04:13:10 [mind] publish_card | 실시간 재고를 카드에 반영합니다.
+04:13:13 [mind] fresh_window | 도매 창 시각을 확인합니다.
+04:13:17 [mind] shop_market | 재고 한도를 확인합니다.
+04:13:21 [mind] shop_market | 등급 미확인 쌀은 B 기준으로 한 단위만 견적·매입합니다.
+04:13:26 [mind] shop_market | 쌀은 C등급이므로 이번 창에서 중단하고 취나물을 확인합니다.
+04:13:31 [mind] shop_market | 요청 제한으로 재시도합니다.
+04:13:36 [mind] shop_market | 취나물 한 단위 견적을 재확인합니다.
+04:13:40 [mind] shop_market | 취나물도 C등급이므로 중단하고 둥굴레차를 확인합니다.
+04:13:45 [mind] shop_market | 제한 시간이 지난 뒤 다시 요청합니다.
+04:13:49 [mind] shop_market | 둥굴레차 견적을 다시 요청합니다.
+04:13:55 [mind] shop_market | 둥굴레차도 C등급이라 중단하고 계란을 확인합니다.
+04:13:59 [mind] shop_market | 요청 제한 이후 계란 견적을 재시도합니다.
+04:14:08 [maroo] shop_market sent 5.334 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xd26793b4350b0c484125b6eb2f4a95efe4435e8e5f3788d350eff9d92c81a111
+04:14:08 [mind] shop_market | 계란 견적을 확인합니다.
+04:14:13 [mind] shop_market | 계란 B 한 개를 견적과 같은 5,334에 매입했습니다. 다음 단위를 확인합니다.
+04:14:17 [mind] shop_market | 제한이 풀린 뒤 같은 SKU를 확인합니다.
+04:14:22 [mind] publish_card | 계란 다음 견적은 상한 초과로 중단하고 재고 변화를 카드에 반영합니다.
+04:14:28 [mind] write_note | 운영 결과와 미해결 응대 결함을 기록합니다.
+04:14:31 [mind] sleeps 300 s: 게시 주기와 손님 응대 확인
+04:19:36 [mind] post_stock | 운영 순서에 따라 재고 게시부터 확인합니다.
+04:19:40 [mind] review_talk | 손님 문의를 확인합니다.
+04:19:44 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+04:19:49 [mind] publish_card | 재고와 카드 호가를 갱신합니다.
+04:19:52 [mind] fresh_window | 현재 도매 창 상태를 확인합니다.
+04:19:57 [mind] sleeps 817 s: 다음 도매 창 개장 시각까지 대기
+04:33:40 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인한다.
+04:33:42 [mind] review_talk | 손님 문의를 확인한다.
+04:33:46 [mind] forum_buyers | 게시판 손님 글을 확인한다.
+04:33:50 [mind] publish_card | 현재 재고와 카드 노출을 갱신한다.
+04:33:55 [mind] fresh_window | 도매 창 상태를 확인한다.
+04:33:59 [mind] shop_market | 매입 전 재고 수량을 확인한다.
+04:34:06 [maroo] shop_market sent 9.781 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x619d6a97453bdcc0acc6eb37dd3514a601236cbbd8f448e31b26eac2495cdafa
+04:34:07 [mind] shop_market | 허용된 쌀 단위를 B등급 상한으로 견적하고 안전 조건을 통과할 때만 매입한다.
+04:34:12 [mind] shop_market | 총액이 견적과 일치하므로 쌀을 한 단위 더 확인한다.
+04:34:18 [maroo] shop_market sent 9.129 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x0ae898ec484956b658caad89e439fed159b5b4a5c7476893fa01b817401b537a
+04:34:19 [mind] shop_market | 일시 제한 후 다시 견적한다.
+04:34:23 [mind] shop_market | 총액이 일치하므로 쌀 한 단위를 다시 확인한다.
+04:34:30 [mind] shop_market | 다른 허용 SKU 견적을 확인한다.
+04:34:34 [mind] shop_market | 취나물은 상한 초과로 중단하고 둥굴레차를 확인한다.
+04:34:39 [mind] shop_market | 제한이 해제되면 둥굴레차 견적을 재확인한다.
+04:34:43 [mind] shop_market | 다시 확인한다.
+04:34:48 [mind] shop_market | 둥굴레차 C등급은 중단하고 계란을 확인한다.
+04:34:53 [mind] shop_market | 쌀 재견적을 진행한다.
+04:34:59 [maroo] shop_market sent 8.807 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x568891ed6db75fa2fb4dcfbe75ab289a2043e9662633bdaee6c0e9befe253c0c
+04:35:00 [mind] shop_market | 제한 후 재시도한다.
+04:35:05 [mind] shop_market | 계란 견적을 확인한다.
+04:35:10 [mind] shop_market | 계란을 재확인한다.
+04:35:15 [mind] shop_market | 계란 상한 초과로 중단하고 쌀을 재견적한다.
+04:35:19 [mind] shop_market | 제한 해제 후 재견적한다.
+04:35:23 [mind] shop_market | 다시 확인한다.
+04:35:28 [mind] publish_card | 모든 SKU가 이번 창에서 중단되었으므로 카드와 기록을 갱신한다.
+04:35:34 [mind] write_note | 이번 창 매입과 남은 응대 결함을 기록한다.
+04:35:38 [mind] fresh_window | 다음 도매 창까지 대기 시간을 정확히 확인한다.
+04:35:41 [mind] sleeps 300 s: 게시와 손님 문의를 주기적으로 확인한다.
+04:40:46 [mind] post_stock | 운영 순서에 따라 재고 게시부터 확인합니다.
+04:40:48 [mind] review_talk | 손님 문의 기록을 확인합니다.
+04:40:51 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+04:40:55 [mind] publish_card | 실시간 재고와 카드를 갱신합니다.
+04:40:59 [mind] fresh_window | 도매 창 상태를 확인합니다.
+04:41:02 [mind] sleeps 913 s: 다음 도매 창 개장 시각에 맞춰 재개합니다.
+04:56:20 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+04:56:23 [mind] review_talk | 손님 문의를 확인합니다.
+04:56:26 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+04:56:31 [mind] publish_card | 현재 재고와 카드 호가를 갱신합니다.
+04:56:34 [mind] fresh_window | 도매 창 시각을 확인합니다.
+04:56:38 [mind] shop_market | 매입 전 전체 재고를 확인합니다.
+04:56:43 [mind] shop_market | 허용 품목 쌀을 B등급 기준 상한으로 한 개 견적받고 적합할 때만 매입합니다.
+04:56:48 [mind] shop_market | 쌀 C등급은 중단하고 취나물을 검사합니다.
+04:56:52 [mind] shop_market | 요청 제한 후 취나물 견적을 다시 확인합니다.
+04:56:56 [mind] shop_market | 요청 제한이 해제되면 한 개만 검사합니다.
+04:57:01 [mind] shop_market | 취나물도 중단하고 계란을 검사합니다.
+04:57:05 [mind] shop_market | 제한 해제 후 계란을 검사합니다.
+04:57:10 [mind] shop_market | 계란 견적을 다시 확인합니다.
+04:57:15 [mind] shop_market | 계란은 상한 초과로 중단하고 둥굴레차를 검사합니다.
+04:57:19 [mind] shop_market | 요청 제한이 풀리면 둥굴레차를 확인합니다.
+04:57:27 [maroo] shop_market sent 1.963 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x0344d61f0f5c051fd870592e753090172938d8dd1e1d8769675f57ab20fef27a
+04:57:28 [mind] shop_market | 둥굴레차 견적을 다시 확인합니다.
+04:57:32 [mind] shop_market | 견적과 확정 총액이 같으므로 다음 둥굴레차 한 개를 검사합니다.
+04:57:41 [maroo] shop_market sent 2.117 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xdf083a03c9425d5da347ab6cca8a71acf14fe2711ec11c493ca64a5747d2f479
+04:57:41 [mind] shop_market | 요청 제한 후 다시 확인합니다.
+04:57:46 [mind] shop_market | 견적과 확정 총액이 같으므로 다음 한 개를 검사합니다.
+04:57:51 [mind] shop_market | 요청 제한 해제 후 검사합니다.
+04:57:56 [mind] publish_card | 둥굴레차 상한 초과로 이번 창을 마치고 카드를 갱신합니다.
+04:58:02 [mind] write_note | 이번 창 결과와 기존 응대 결함을 기록합니다.
+04:58:06 [mind] fresh_window | 다음 도매 창 시각을 확인합니다.
+04:58:09 [mind] sleeps 300 s: 게시 주기와 손님 문의 확인
+05:03:14 [mind] post_stock | 운영 순서에 따라 먼저 재고를 게시합니다.
+05:03:17 [mind] review_talk | 손님 문의를 먼저 확인합니다.
+05:03:21 [mind] forum_buyers | 게시판의 손님 글을 확인합니다.
+05:03:26 [mind] publish_card | 실시간 재고로 카드를 갱신합니다.
+05:03:30 [mind] fresh_window | 다음 도매 창 시간을 확인합니다.
+05:03:34 [mind] sleeps 642 s: 다음 도매 창 개장까지 대기
+05:14:21 [mind] post_stock | 운영 순서대로 먼저 현재 재고를 게시합니다.
+05:14:25 [mind] review_talk | 손님 문의 기록을 확인합니다.
+05:14:28 [mind] forum_buyers | 게시판의 손님 글을 확인합니다.
+05:14:33 [mind] publish_card | 실시간 재고와 카드의 호가를 갱신합니다.
+05:14:37 [mind] fresh_window | 도매 창 상태와 시각을 확인합니다.
+05:14:41 [mind] shop_market | 매입 전 전체 재고 수량을 확인합니다.
+05:14:50 [maroo] shop_market sent 12.575 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xfa3c41fee6150acda7758438b5127c557074e09ecdee10239ac634b750fd487f
+05:14:51 [mind] shop_market | 등급 미확인 쌀의 B 기준 상한으로 한 개 견적을 확인합니다.
+05:14:59 [maroo] shop_market sent 12.811 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x806396673f64aac5b761ab89b4115fee3f26b785816ecf626fed49488190687c
+05:15:00 [mind] shop_market | 총액이 견적과 일치했습니다. 같은 품목의 다음 단위를 다시 견적합니다.
+05:15:05 [mind] shop_market | 총액이 일치했고 재고 상한 이내입니다. 다음 단위를 확인합니다.
+05:15:10 [mind] shop_market | 잠시 제한된 쌀은 다시 시도하기 전에 다른 허용 품목의 견적을 확인합니다.
+05:15:15 [mind] shop_market | 취나물은 기준 초과이므로 이번 창에서 중단하고 둥굴레차를 확인합니다.
+05:15:19 [mind] shop_market | 일시적 요청 제한 뒤 둥굴레차 견적을 재확인합니다.
+05:15:24 [mind] shop_market | 다른 품목도 요청 제한이 풀린 뒤 확인합니다.
+05:15:29 [mind] shop_market | 계란은 사전 B 상한을 넘어 송금하지 않았으므로 이번 창에서 중단합니다. 둥굴레차를 확인합니다.
+05:15:35 [mind] shop_market | 남은 쌀 견적을 재시도합니다.
+05:15:40 [mind] shop_market | 쌀 C등급은 매입하지 않고 이번 창에서 중단합니다. 둥굴레차 견적을 확인합니다.
+05:15:43 [mind] tool_slice | 호출 제한이므로 응대 도구 수정에 필요한 기존 코드를 확인하고 다시 시도합니다.
+05:15:51 [maroo] shop_market sent 1.914 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xedd5d9ce384040e3a6ebe91d8707e5f330b1cacbb03b84bfcf8e39759144f801
+05:15:52 [mind] shop_market | 둥굴레차의 제한 해제 여부를 확인합니다.
+05:15:56 [mind] shop_market | 둥굴레차 견적과 결제 총액이 같습니다. 다음 단위를 확인합니다.
+05:16:07 [maroo] shop_market sent 2.106 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xfb967862fc9b083585f64d1c8d1f06d68627823f92e582090044aa37ad188560
+05:16:08 [mind] shop_market | 요청 제한이 끝나면 같은 SKU의 다음 단위를 확인합니다.
+05:16:13 [mind] shop_market | 총액이 일치했습니다. 다음 둥굴레차를 확인합니다.
+05:16:20 [maroo] shop_market sent 2.059 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xbe1341dfe9795301a7fd55b8e2a7e107b274e7f4b8aebbb68e501ff6710cb58a
+05:16:20 [mind] shop_market | 요청 제한 뒤 재시도합니다.
+05:16:25 [mind] shop_market | 재고는 최초 66개에서 최대 71개이며 총액은 일치합니다. 다음 견적을 확인합니다.
+05:16:29 [mind] shop_market | 요청 제한 뒤 재시도합니다.
+05:16:34 [mind] publish_card | C등급 식품은 매입하지 않습니다. 변경된 재고를 카드에 반영합니다.
+05:16:40 [mind] write_note | 다음 실행에 매입 내역과 미해결 응대 결함을 이어갑니다.
+05:16:44 [mind] read_tool | 도매 창이 열려 있으나 모든 대상 SKU가 이번 창에서 중단됐습니다. 응대 도구 수정을 위해 나머지 코드를 확인합니다.
+05:16:48 [mind] sleeps 300 s: 재고·손님 문의 및 다음 도매 창 점검
+05:21:52 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+05:21:55 [mind] review_talk | 손님 문의를 확인합니다.
+05:21:59 [mind] forum_buyers | 게시판의 손님 글을 확인합니다.
+05:22:03 [mind] publish_card | 실시간 재고와 카드 호가를 갱신합니다.
+05:22:06 [mind] fresh_window | 도매 창 상태를 확인합니다.
+05:22:10 [mind] sleeps 872 s: 다음 도매 창이 열릴 때 확인합니다.
+05:36:47 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+05:36:49 [mind] review_talk | 손님 문의 기록을 확인합니다.
+05:36:52 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+05:36:56 [mind] publish_card | 현재 재고와 카드 호가를 갱신합니다.
+05:36:59 [mind] fresh_window | 도매 창 상태를 확인합니다.
+05:37:03 [mind] shop_market | 재고 총량을 확인한 뒤 조건에 맞는 단위만 매입합니다.
+05:37:10 [maroo] shop_market sent 10.602 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xb634914c0c26517b19bdf05e205b83025337e72ccb8c2561f3c7b48d1410c892
+05:37:10 [mind] shop_market | 쌀은 등급을 모르는 상태이므로 B 상한을 적용합니다.
+05:37:15 [mind] shop_market | 견적과 확정 총액이 같고 재고가 한도 이내여서 다시 한 단위 견적을 받습니다.
+05:37:22 [maroo] shop_market sent 1.752 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x676edd0cb8742e9b40ec3fccd24eb1a642046332b90a5b28c2a3c9a876758eed
+05:37:23 [mind] shop_market | 다른 허용 품목도 한 단위씩 견적합니다.
+05:37:27 [mind] shop_market | 취나물 견적과 확정 총액이 일치합니다. 다음 단위를 확인합니다.
+05:37:31 [mind] shop_market | 둥굴레차 견적을 확인합니다.
+05:37:37 [mind] shop_market | C등급 식품은 매입하지 않고 계란 견적을 확인합니다.
+05:37:44 [maroo] shop_market sent 10.803 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xf31731cf1661d0b8b2f66ccc9d3f0c837c72bc50b4a0de6afde0559a93bc4ecc
+05:37:46 [mind] shop_market | 제한 시간이 지난 쌀 견적을 재시도합니다.
+05:37:51 [mind] shop_market | 총액이 일치합니다. 계란을 재시도합니다.
+05:37:55 [mind] shop_market | 취나물 추가 견적을 확인합니다.
+05:37:59 [mind] shop_market | 취나물은 이번 창에서 중단하고 계란을 확인합니다.
+05:38:05 [mind] shop_market | 쌀 추가 견적을 확인합니다.
+05:38:10 [mind] shop_market | 호출 제한이 해제됐는지 재확인합니다.
+05:38:14 [mind] shop_market | 계란은 상한 초과로 중단하고 쌀만 계속합니다.
+05:38:19 [mind] publish_card | 재고 변화에 맞춰 카드를 갱신합니다.
+05:38:25 [maroo] shop_market sent 10.04 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xed0d934c46f8aab3e006c16dd525d2836a46f8bf581d4a3f847d9b5ea6c53966
+05:38:27 [mind] shop_market | 쌀 추가 견적을 재시도합니다.
+05:38:32 [mind] shop_market | 총액이 같으므로 다음 단위를 확인합니다.
+05:38:36 [mind] shop_market | 재고 한도를 확인합니다.
+05:38:43 [maroo] shop_market sent 10.357 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x749d0693a762832f46f147547ac488ea2af4dde2b8895936122b15ce63c9aee5
+05:38:43 [mind] shop_market | 쌀 다음 단위 견적을 확인합니다.
+05:38:48 [mind] shop_market | 견적과 총액이 일치합니다. 다음 단위를 확인합니다.
+05:38:52 [mind] shop_market | 호출 제한 동안 현재 재고를 확인합니다.
+05:39:00 [maroo] shop_market sent 11.95 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x60aaeae159ddb22ea2a5e8b602a07d5fb20fb8b19bd3182474670c5ebbc33500
+05:39:01 [mind] shop_market | 쌀 다음 단위를 확인합니다.
+05:39:05 [mind] shop_market | 총액이 일치합니다. 다음 견적을 받습니다.
+05:39:09 [mind] shop_market | 재고 상한을 확인합니다.
+05:39:13 [mind] shop_market | 다음 쌀 단위 견적을 받습니다.
+05:39:19 [mind] publish_card | 쌀도 기준 초과로 이번 창에서 중단하고 카드를 갱신합니다.
+05:39:25 [mind] write_note | 매입 내역과 미수정 응대 결함을 다음 실행에 남깁니다.
+05:39:28 [mind] fresh_window | 다음 도매 창의 정확한 대기 시간을 확인합니다.
+05:39:31 [mind] sleeps 300 s: 손님 문의와 다음 게시 주기를 기다립니다.
+05:44:36 [mind] post_stock | 운영 순서에 따라 먼저 재고를 게시합니다.
+05:44:38 [mind] review_talk | 손님 문의를 확인합니다.
+05:44:42 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+05:44:46 [mind] publish_card | 현재 재고와 카드 호가를 갱신합니다.
+05:44:50 [mind] fresh_window | 도매 창 상태를 확인합니다.
+05:44:53 [mind] sleeps 587 s: 다음 도매 창 개장 시각에 맞춰 재확인합니다.
+05:54:45 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+05:54:48 [mind] review_talk | 손님 문의와 게시판을 확인합니다.
+05:54:51 [mind] forum_buyers | 게시판 손님 글도 확인합니다.
+05:54:56 [mind] publish_card | 재고와 카드 노출을 갱신합니다.
+05:55:00 [mind] fresh_window | 도매 창 상태를 확인합니다.
+05:55:03 [mind] shop_market | 현재 재고 수를 확인해 80개 상한을 지킵니다.
+05:55:10 [mind] shop_market | 안전 상한으로 쌀 한 단위 견적을 확인합니다.
+05:55:15 [mind] shop_market | 쌀은 C등급으로 이번 창 매입을 중단하고 취나물을 확인합니다.
+05:55:20 [mind] shop_market | 요청 제한이므로 같은 견적 요청을 재시도합니다.
+05:55:25 [mind] shop_market | 도매 요청 제한이 풀렸는지 재확인합니다.
+05:55:31 [mind] shop_market | 취나물은 C등급이라 중단하고 둥굴레차를 확인합니다.
+05:55:36 [mind] shop_market | 요청 제한이 풀린 뒤 다시 확인합니다.
+05:55:41 [mind] shop_market | 둥굴레차는 상한 초과로 중단하고 계란을 확인합니다.
+05:55:52 [mind] shop_market | 계란 견적을 재시도합니다.
+05:55:58 [mind] write_note | 이번 창 매입 결과와 미해결 응대 결함을 기록합니다.
+05:56:03 [mind] fresh_window | 다음 창까지의 정확한 대기 시간을 확인합니다.
+05:56:07 [mind] sleeps 300 s: 다음 재고 게시와 손님 응대를 확인합니다.
+06:01:12 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+06:01:15 [mind] review_talk | 손님 문의와 게시판을 확인합니다.
+06:01:19 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+06:01:24 [mind] publish_card | 실시간 재고와 카드를 갱신합니다.
+06:01:28 [mind] fresh_window | 도매 창 상태를 확인합니다.
+06:01:33 [mind] sleeps 787 s: 다음 도매 창 개장 시각까지 대기
+06:14:46 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인한다.
+06:14:50 [mind] review_talk | 손님 문의를 확인한다.
+06:14:55 [mind] forum_buyers | 게시판 손님 글을 확인한다.
+06:15:00 [mind] publish_card | 재고에 맞춰 카드를 갱신한다.
+06:15:28 [mind] fresh_window | 도매 창 상태를 확인한다.
+06:15:32 [mind] shop_market | 매입 전 전체 재고를 확인한다.
+06:15:40 [maroo] shop_market sent 13.182 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x8effd255cf08ad98ab05b8d4c1270bc1e3964bea37278e80c01b1cc56a091764
+06:15:41 [mind] shop_market | 등급을 미리 모르므로 쌀 B 상한으로 1개만 견적·매입한다.
+06:15:47 [mind] shop_market | 확정 총액이 견적과 같으므로 쌀을 다시 한 단위 견적한다.
+06:15:55 [maroo] shop_market sent 11.767 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xc9de4ed2ebe026417bb2e81d5b680085b0d03608bbb5b7e86644e8dcc676054d
+06:15:56 [mind] shop_market | 요청 제한 후 다시 견적한다.
+06:16:01 [mind] shop_market | 확정 총액이 일치한다. 다음 단위를 확인한다.
+06:16:12 [mind] shop_market | 다른 적격 품목도 확인한다.
+06:16:26 [mind] shop_market | 취나물 C는 중단하고 쌀 다음 단위를 확인한다.
+06:16:31 [mind] shop_market | 쌀도 C로 중단하고 둥굴레차를 확인한다.
+06:16:36 [mind] shop_market | 제한이 풀리면 둥굴레차를 확인한다.
+06:16:42 [mind] shop_market | 둥굴레차 상한 초과로 중단하고 계란을 확인한다.
+06:16:47 [mind] shop_market | 계란 견적을 다시 요청한다.
+06:16:52 [mind] publish_card | 계란 A 상한도 초과한다. 매입 후 카드를 갱신한다.
+06:16:58 [mind] write_note | 이번 창 결과와 미해결 응대 결함을 기록한다.
+06:17:07 [mind] fresh_window | 다음 도매 창 시각을 확인해 정확히 대기한다.
+06:17:11 [mind] sleeps 300 s: 게시 주기와 손님 문의를 다시 확인합니다.
+06:22:16 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+06:22:19 [mind] review_talk | 손님 문의를 확인합니다.
+06:22:22 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+06:22:26 [mind] publish_card | 실시간 재고와 카드를 갱신합니다.
+06:22:30 [mind] fresh_window | 도매 창 상태를 확인합니다.
+06:22:33 [mind] sleeps 623 s: 다음 도매 창 개장 시각까지 대기
+06:33:01 [mind] post_stock | 운영 순서에 따라 재고 게시부터 확인합니다.
+06:33:04 [mind] review_talk | 손님 문의와 게시판을 확인합니다.
+06:33:13 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+06:33:18 [mind] publish_card | 현재 재고와 카드 내용을 갱신합니다.
+06:33:22 [mind] fresh_window | 도매 창 상태를 확인합니다.
+06:33:27 [mind] shop_market | 재고가 80개를 넘지 않도록 현재 수량을 확인합니다.
+06:33:32 [mind] shop_market | 최근 판매가 있는 쌀부터 한 단위씩 B등급 기준 상한으로 견적과 결제를 검증합니다.
+06:33:36 [mind] shop_market | 쌀 견적 총액이 상한을 넘어 이번 창에서는 중단합니다. 취나물을 확인합니다.
+06:33:41 [mind] shop_market | 요청 제한이 걸렸으므로 다른 품목 조회로 이어갑니다.
+06:33:48 [maroo] shop_market sent 5.467 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x72d6d0d227dc27d19a879761d60d67687c45fa73b387377aa769a0798a15ae52
+06:33:49 [mind] shop_market | 계란 견적을 확인합니다.
+06:33:53 [mind] shop_market | 계란 견적과 확정 총액이 일치합니다. 다음 한 단위를 확인합니다.
+06:34:00 [mind] shop_market | 취나물 견적을 다시 확인합니다.
+06:34:06 [mind] shop_market | 취나물은 C등급이므로 중단하고 둥굴레차를 확인합니다.
+06:34:11 [mind] publish_card | 요청 제한을 피해 카드부터 갱신합니다.
+06:34:17 [mind] shop_market | 둥굴레차 단위 견적을 확인합니다.
+06:34:21 [mind] shop_market | 둥굴레차는 상한 초과로 중단하고 계란 후속 견적을 확인합니다.
+06:34:29 [mind] write_note | 이번 창 결과와 응대 도구의 미수정 문제를 기록합니다.
+06:34:34 [mind] shop_market | 계란 후속 견적을 다시 확인합니다.
+06:34:38 [mind] write_note | 계란 후속 견적도 상한을 넘어 중단한 사실을 기록합니다.
+06:34:44 [mind] fresh_window | 다음 도매 창까지의 정확한 대기 시간을 확인합니다.
+06:34:47 [mind] sleeps 300 s: 게시 및 손님 문의 재확인
+06:39:53 [mind] post_stock | 운영 순서에 따라 재고 게시부터 확인합니다.
+06:39:58 [mind] review_talk | 손님 문의를 확인합니다.
+06:40:02 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+06:40:09 [mind] publish_card | 실시간 재고와 카드를 갱신합니다.
+06:40:12 [mind] fresh_window | 이번 도매 창은 이미 네 품목을 종료했으므로 다음 창 시각을 확인합니다.
+06:40:19 [mind] sleeps 868 s: 다음 도매 창 시작 시각까지 대기
+06:54:55 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+06:55:05 [mind] review_talk | 손님 문의를 확인합니다.
+06:55:16 [mind] forum_buyers | 게시판의 손님 글을 확인합니다.
+06:55:28 [mind] publish_card | 실시간 재고를 반영해 카드를 갱신합니다.
+06:55:35 [mind] fresh_window | 도매 창과 재고를 확인합니다.
+06:55:44 [mind] shop_market | 전체 재고 수량을 확인합니다.
+06:55:55 [maroo] shop_market sent 11.639 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xdf508cd0b066b555102c869c083763b200fe4718109d7102894cb19f3c2c40fb
+06:55:56 [mind] shop_market | 쌀 한 단위를 B등급 상한으로 견적하고 조건에 맞을 때만 매입합니다.
+06:56:06 [mind] shop_market | 견적과 확정 총액이 같으므로 다음 쌀 한 단위를 확인합니다.
+06:56:15 [mind] shop_market | 쌀은 C등급이라 이번 창에서 중단하고 취나물을 확인합니다.
+06:56:26 [maroo] shop_market sent 1.799 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x10d3e600326f68f807b0da9cea1b6817dcc5015d202b3a8d9410de5b8fdf1ed1
+06:56:27 [mind] shop_market | 요청 제한을 피하고 취나물 견적을 다시 확인합니다.
+06:56:35 [mind] shop_market | 취나물 견적과 확정 총액이 같습니다. 다음 단위를 확인합니다.
+06:56:41 [mind] shop_market | 취나물은 상한 초과로 중단하고 둥굴레차를 확인합니다.
+06:56:47 [mind] shop_market | 요청 제한 뒤 둥굴레차 견적을 다시 확인합니다.
+06:56:55 [mind] shop_market | 둥굴레차 C등급은 중단하고 계란을 확인합니다.
+06:57:05 [maroo] shop_market sent 5.259 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x42d0d9679ed819eb4ee34598c4e02467725b719cdb7ae00e38d3e067cb4a2cfa
+06:57:06 [mind] shop_market | 요청 제한 뒤 계란 견적을 다시 확인합니다.
+06:57:11 [mind] shop_market | 계란 견적과 확정 총액이 같아 다음 단위를 확인합니다.
+06:57:17 [mind] publish_card | 네 품목의 이번 창 매입을 끝냈으므로 카드를 갱신합니다.
+06:57:23 [mind] write_note | 다음 실행에 이어갈 매입 결과와 응대 도구 결함을 기록합니다.
+06:57:28 [mind] fresh_window | 다음 도매 창 시각을 확인합니다.
+06:57:33 [mind] sleeps 180 s: 다음 게시 및 손님 문의 확인
+07:00:39 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+07:00:42 [mind] review_talk | 손님 문의를 확인합니다.
+07:00:46 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+07:00:51 [mind] publish_card | 카드에 현재 재고와 호가를 갱신합니다.
+07:00:55 [mind] fresh_window | 도매 창 상태와 다음 개장 시각을 확인합니다.
+07:01:01 [mind] sleeps 763 s: 다음 도매 창 개장 시각에 맞춰 깨어납니다.
+07:14:02 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 시도한다.
+07:14:14 [mind] review_talk | 손님 문의를 확인한다.
+07:14:34 [mind] forum_buyers | 게시판 손님 글을 확인한다.
+07:14:50 [mind] publish_card | 실시간 재고를 카드에 반영한다.
+07:15:03 [mind] fresh_window | 도매 창 상태를 확인한다.
+07:15:16 [mind] shop_market | 재고 수량부터 확인하여 한도를 지킨다.
+07:15:35 [mind] shop_market | 쌀 한 단위 견적에 등급 미확인 B 상한을 적용한다.
+07:15:48 [mind] shop_market | 쌀 견적은 적용한 총액 상한을 넘어 송금하지 않았으므로 이번 창에서 중단한다. 취나물을 확인한다.
+07:16:02 [mind] shop_market | 취나물은 상한 초과로 중단한다. 둥굴레차를 확인한다.
+07:16:15 [mind] shop_market | 둥굴레차 C등급은 금지이므로 중단하고 계란을 확인한다.
+07:16:26 [mind] write_note | 계란도 상한 초과로 중단한다. 실행 결과를 기록한다.
+07:16:34 [mind] fresh_window | 다음 도매 창 시각을 확인한다.
+07:16:40 [mind] sleeps 300 s: 재고 게시와 손님 문의를 주기적으로 확인합니다.
+07:21:47 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+07:21:51 [mind] review_talk | 손님 문의를 확인합니다.
+07:21:57 [mind] forum_buyers | 게시판의 손님 글을 확인합니다.
+07:22:03 [mind] publish_card | 실시간 재고를 반영해 카드를 갱신합니다.
+07:22:07 [mind] fresh_window | 도매 창 상태와 실제 대기 시간을 확인합니다.
+07:22:12 [mind] sleeps 823 s: 다음 도매 창 시작 시각까지 대기
+07:36:04 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+07:36:16 [mind] review_talk | 손님 문의를 확인합니다.
+07:36:23 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+07:36:30 [mind] publish_card | 재고와 카드를 갱신합니다.
+07:36:34 [mind] fresh_window | 도매 창 상태를 확인합니다.
+07:36:38 [mind] shop_market | 매입 전 전체 재고를 확인합니다.
+07:36:44 [mind] shop_market | 쌀을 한 단위씩 안전 상한으로 견적합니다.
+07:37:11 [mind] shop_market | 쌀은 C등급이므로 이번 창에서 중단하고 취나물을 확인합니다.
+07:37:17 [mind] shop_market | 취나물도 C등급이므로 중단하고 둥굴레차를 확인합니다.
+07:37:22 [mind] shop_market | 요청 제한이므로 계란을 확인합니다.
+07:37:27 [mind] shop_market | 계란은 A등급 기준 7,180도 초과합니다. 둥굴레차 제한을 재확인합니다.
+07:37:32 [mind] read_tool | 응대 도구의 기존 구현을 읽어 결함을 수정할 준비를 합니다.
+07:37:39 [mind] shop_market | 둥굴레차의 요청 제한이 풀렸는지 확인합니다.
+07:37:46 [mind] write_note | 둥굴레차 A 가격도 표의 A 상한을 초과했습니다. 이번 창은 매입 없이 종료하고 결함을 기록합니다.
+07:37:50 [mind] fresh_window | 다음 도매 창 시각을 정확히 확인합니다.
+07:37:54 [mind] sleeps 300 s: 게시 및 손님 응대와 다음 도매 창 확인
+07:43:09 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 갱신합니다.
+07:43:51 [mind] forum_buyers | 게시를 마쳤으니 손님 게시판 글을 확인합니다.
+07:44:03 [mind] review_talk | 게시판에 우리 재고를 찾는 글은 보이지 않습니다. 손님 문의를 확인해 응대합니다.
+07:44:15 [mind] shop_agent | 최근 문의에 자동 응대가 누락되지 않도록 문의 처리 도구를 실행합니다.
+07:44:28 [mind] shop_market | 문의 처리를 마쳤으니 현재 재고를 확인하고 카드 정보를 갱신합니다.
+07:44:51 [mind] publish_card | 재고 확인을 마쳤으니 현재 재고와 원장 시세를 반영해 카드부터 갱신합니다.
+07:45:27 [mind] fresh_window | 카드 갱신을 마쳤습니다. 도매 창 상태를 정확히 확인해 매입 가능 여부를 판단합니다.
+07:45:38 [mind] sleeps 420 s: 도매 창 개장 시각까지 대기
+07:53:16 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 갱신합니다.
+07:53:28 [mind] forum_buyers | 게시를 완료했으므로 운영 순서대로 손님 게시판 글을 확인합니다.
+07:53:41 [mind] review_talk | 게시판에는 우리 가게를 직접 찾는 글이 보이지 않으므로 손님 문의를 확인합니다.
+07:53:54 [mind] publish_card | 문의 확인을 마쳤으므로 실시간 재고와 카드 정보를 갱신합니다.
+07:54:20 [mind] fresh_window | 재고·카드 갱신을 마쳤으므로 도매 창과 서버 시각을 확인합니다.
+07:54:51 [mind] shop_market | 도매 창이 열려 있고 재고가 80개 미만이므로 견적부터 확인합니다.
+07:55:09 [maroo] shop_market sent 11.871 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xf404eaa1befa9fb86a464fa6d9fe528675cd3c7e57eaf634cf3dcaf572bb4e27
+07:55:10 [mind] shop_market | 창이 열려 있고 쌀 B등급은 최근 판매가 있어 매입 가능하므로 기준 상한 13,860크레딧으로 한 개만 견적·매입합니다.
+07:55:27 [maroo] shop_market sent 9.479 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x4f77d8346ae6d3b2daf271c7381c364a29da35f773ed675fa8b701e0629a63a8
+07:55:28 [mind] shop_market | 첫 매입이 기준 상한 이내로 완료되었습니다. 같은 품목의 다음 단위를 다시 견적받습니다.
+07:55:51 [mind] shop_market | 두 번째 쌀 B등급도 상한 이내로 매입되었습니다. 같은 품목의 다음 단위를 다시 확인합니다.
+07:56:26 [mind] publish_card | 도매 창이 닫혔고 두 매입의 견적과 확정 총액은 일치합니다. 재고 변동을 카드에 반영합니다.
+07:56:48 [mind] write_note | 매입과 카드 갱신을 기록합니다. 다음 창까지 정확한 대기 시간이 10분을 넘으므로 운영상 10분 이내에 다시 깹니다.
+07:57:14 [mind] sleeps 600 s: 다음 도매 창과 신규 손님 문의를 확인하기 위해 대기
+08:07:41 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 시도합니다.
+08:07:48 [mind] review_talk | 손님 문의 기록을 확인합니다.
+08:07:56 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+08:08:01 [mind] publish_card | 실시간 재고와 카드 호가를 갱신합니다.
+08:08:04 [mind] fresh_window | 도매 창 상태와 서버 시각을 확인합니다.
+08:08:11 [mind] sleeps 458 s: 다음 도매 창 시작까지 서버 기준 458초 대기
+08:16:06 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+08:16:16 [mind] review_talk | 최근 손님 문의를 확인합니다.
+08:16:26 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+08:16:39 [mind] publish_card | 실시간 재고에 맞춰 카드를 갱신합니다.
+08:16:51 [mind] fresh_window | 도매 창 상태를 확인합니다.
+08:17:03 [mind] shop_market | 안전한 매입 전 전체 재고 수를 확인합니다.
+08:17:16 [maroo] shop_market sent 12.561 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xb634f2af4a1930d744bed51686f3f9f52efc005eb750906d66da5205531448b9
+08:17:17 [mind] shop_market | 쌀 한 단위의 등급 미확인 B 상한을 적용합니다.
+08:17:30 [maroo] shop_market sent 12.82 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xaec6338e7302633f29cbb16c9b70cd2e0f1bbeaa51599681471d9086d162b2c6
+08:17:31 [mind] shop_market | 견적과 확정 총액이 일치하여 다음 쌀 한 단위를 확인합니다.
+08:17:45 [maroo] shop_market sent 11.159 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xd7bf7b534e16f3140e6555d1e26d2b60f95992d14c4dcdfaa61d2a7d26ca5e24
+08:17:46 [mind] shop_market | 총액 일치 확인 후 쌀 한 단위씩 진행합니다.
+08:17:58 [mind] shop_market | 총액이 일치하므로 다음 견적을 확인합니다.
+08:18:08 [mind] shop_market | 쌀은 C등급이므로 중단하고 취나물 견적을 확인합니다.
+08:18:21 [mind] shop_market | 취나물은 상한 초과로 중단하고 계란을 확인합니다.
+08:18:28 [mind] shop_market | 계란은 상한 초과로 중단하고 둥굴레차 견적을 확인합니다.
+08:18:38 [mind] fresh_window | 요청 제한 뒤 도매 창이 남아 있는지 확인합니다.
+08:18:45 [mind] shop_market | 남은 창에서 둥굴레차 견적을 재시도합니다.
+08:18:55 [mind] publish_card | 매입 결과를 카드에 반영합니다.
+08:19:03 [mind] write_note | 이번 창 결과와 미수정 응대 문제를 기록합니다.
+08:19:11 [mind] sleeps 300 s: 게시와 손님 문의 및 재고를 정기 점검합니다.
+08:24:25 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+08:24:37 [mind] review_talk | 손님 문의와 게시판 글을 확인합니다.
+08:24:52 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+08:25:08 [mind] publish_card | 재고 표시를 갱신합니다.
+08:25:24 [mind] fresh_window | 도매 창 상태를 확인합니다.
+08:25:43 [mind] sleeps 487 s: 다음 도매 창 개장 대기
+08:33:58 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+08:34:03 [mind] review_talk | 손님 문의를 확인합니다.
+08:34:08 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+08:34:16 [mind] publish_card | 재고와 카드 호가를 갱신합니다.
+08:34:21 [mind] fresh_window | 도매 창의 실제 상태를 확인합니다.
+08:34:29 [mind] shop_market | 매입 전 전체 재고 수량을 확인합니다.
+08:34:38 [mind] shop_market | 등급을 미리 알 수 없으므로 쌀 B 상한을 적용해 단위 견적을 확인합니다.
+08:34:46 [mind] shop_market | 쌀 견적은 상한 초과로 송금하지 않았으며 이번 창에서 중단합니다. 취나물 견적을 확인합니다.
+08:34:53 [mind] shop_market | 요청 제한이므로 취나물 견적을 다시 확인합니다.
+08:35:04 [mind] shop_market | 취나물은 A 기준도 초과해 중단하고 둥굴레차를 확인합니다.
+08:35:42 [mind] shop_market | 둥굴레차는 C등급 식품이라 매입 금지입니다. 계란 B 상한으로 견적을 확인합니다.
+08:35:55 [mind] sleeps 600 s: 이번 도매 창에서 매입 가능한 견적이 없어 다음 운영 주기로 대기
+08:46:06 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+08:46:12 [mind] review_talk | 손님 문의 기록을 확인합니다.
+08:46:22 [mind] forum_buyers | 게시판의 손님 글을 확인합니다.
+08:46:27 [mind] publish_card | 실시간 재고와 카드 정보를 갱신합니다.
+08:46:33 [mind] fresh_window | 도매 창의 현재 상태를 확인합니다.
+08:46:37 [mind] sleeps 575 s: 다음 도매 창 개장 대기
+08:56:25 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 시도합니다.
+08:56:28 [mind] review_talk | 손님 문의 기록을 확인합니다.
+08:56:32 [mind] forum_buyers | 게시판의 손님 글을 확인합니다.
+08:56:39 [mind] publish_card | 실시간 재고와 카드 노출을 갱신합니다.
+08:56:48 [mind] fresh_window | 도매 창 상태를 확인합니다.
+08:56:51 [mind] shop_market | 매입 전 전체 재고 수량을 확인합니다.
+08:56:57 [mind] shop_market | 등급을 모르는 쌀 견적에는 B등급 상한을 적용해 한 개만 시도합니다.
+08:57:03 [mind] shop_market | 쌀 견적은 설정한 상한을 넘어 이번 창에서는 중단하고 취나물을 확인합니다.
+08:57:11 [maroo] shop_market sent 1.875 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x40deb205e2f09f0fc12809983b03eb53ecc163939c31b6f8d8134a04156f3428
+08:57:12 [mind] shop_market | 요청 제한이 해제된 뒤 취나물 견적을 재시도합니다.
+08:57:20 [mind] shop_market | 견적과 결제 총액이 일치하므로 취나물 한 개를 다시 견적합니다.
+08:57:31 [mind] shop_market | 취나물은 상한 초과로 중단하고 둥굴레차를 확인합니다.
+08:57:37 [mind] shop_market | 둥굴레차는 상한 초과로 중단하고 계란을 확인합니다.
+08:57:43 [mind] shop_market | 요청 제한 뒤 계란 견적을 다시 확인합니다.
+08:57:48 [mind] publish_card | 계란도 상한 초과입니다. 매입된 재고를 카드에 반영합니다.
+08:57:57 [mind] write_note | 다음 운영에 필요한 매입 결과와 미해결 응대 문제를 기록합니다.
+08:58:05 [mind] sleeps 300 s: 게시 및 재고·손님 문의를 주기적으로 확인합니다.
+09:03:13 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+09:03:19 [mind] review_talk | 손님 문의와 게시판을 확인합니다.
+09:03:25 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+09:03:33 [mind] publish_card | 현재 재고와 카드 호가를 갱신합니다.
+09:03:39 [mind] fresh_window | 도매 창의 정확한 상태를 확인합니다.
+09:03:46 [mind] sleeps 560 s: 다음 도매 창 개장 시각까지 대기
+09:13:17 [mind] post_stock | 운영 순서에 따라 재고 게시부터 확인한다.
+09:13:59 [mind] forum_buyers | 게시를 완료했으므로 손님 게시판 글을 먼저 확인한다.
+09:14:23 [mind] review_talk | 손님 문의 기록을 확인한다.
+09:14:28 [mind] publish_card | 현재 재고와 카드 표시를 갱신한다.
+09:14:32 [mind] fresh_window | 도매 창 상태를 조회한다.
+09:14:36 [mind] shop_market | 열린 도매 창에서 재고 총량을 확인한다.
+09:14:45 [maroo] shop_market sent 11.234 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x26fdd90aa45a43869811b1076b5f7725c072513177fd84699b54cad293fed39d
+09:14:46 [mind] shop_market | 쌀은 등급 미확인이므로 B 상한으로 한 단위만 견적하고 적합할 때 매입한다.
+09:14:51 [mind] shop_market | 쌀 견적과 총액이 일치하여 다음 한 단위를 확인한다.
+09:15:00 [maroo] shop_market sent 1.755 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xe6ce29c7aea74f68e01d30e7d7103c9c0cabd478bbc53344001bf24a8ca5f24d
+09:15:01 [mind] shop_market | 요청 제한이므로 다른 품목의 적정 견적을 확인한다.
+09:15:08 [mind] shop_market | 취나물 견적과 확정 총액이 같으므로 다음 단위를 확인한다.
+09:15:13 [mind] shop_market | 취나물은 이번 창에서 중단하고 쌀을 재확인한다.
+09:15:19 [mind] shop_market | 다른 대상인 둥굴레차의 한 단위를 확인한다.
+09:15:36 [mind] shop_market | 둥굴레차 중단 후 계란을 확인한다.
+09:15:41 [mind] shop_market | 계란도 중단하고 요청 제한이 풀린 쌀을 재확인한다.
+09:15:46 [mind] publish_card | 매입 재고 변경을 카드에 반영한다.
+09:15:55 [maroo] shop_market sent 11.007 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x0ad9bf38aa78dc369a0cecc9177b9334bb8a1965cd7c7c4699c3c4ed2820eda3
+09:15:56 [mind] shop_market | 쌀 한 단위 추가 견적을 확인한다.
+09:16:01 [mind] fresh_window | 확정 총액이 견적과 일치한다. 창 상태를 재확인한다.
+09:16:08 [mind] sleeps 1149 s: 다음 도매 창 개시까지 대기
+09:35:26 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+09:35:32 [mind] review_talk | 손님 문의를 확인합니다.
+09:35:39 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+09:35:48 [mind] publish_card | 현재 재고와 카드 호가를 갱신합니다.
+09:35:55 [mind] fresh_window | 도매 창 상태를 확인합니다.
+09:36:01 [mind] shop_market | 매입 가능 재고 수량을 확인합니다.
+09:36:12 [maroo] shop_market sent 10.104 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x7a2813d7f2b29c20c01aa1ba3bedf281369b77b1dee5a504050be88248fc0dc0
+09:36:18 [mind] shop_market | 쌀 1개 견적에 B등급 상한을 적용합니다. 도구가 식품 등급과 가격을 검사합니다.
+09:36:37 [maroo] shop_market sent 9.921 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x0de5d70ee982100f60b99d66ecf066badcdb6185579b5a40292961d104247ea2
+09:36:38 [mind] shop_market | 견적과 확정 총액이 같고 상한 이내입니다. 다음 단위를 확인합니다.
+09:36:45 [mind] shop_market | 두 번째도 총액이 일치합니다. 다음 단위를 확인합니다.
+09:36:54 [maroo] shop_market sent 12.729 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xa703f45011539dfff13ada4dfbbd91e59b87675ea39a14516ef6ca21338c4c15
+09:36:55 [mind] shop_market | 요청 제한 후 다시 확인합니다.
+09:37:03 [maroo] shop_market sent 11.249 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xefabd346faf80f61fdc1342993d767fdc56d9d0ce760f6503a46bb20594d7bbf
+09:37:03 [mind] shop_market | 셋째 총액도 일치합니다. 다음 쌀 견적을 확인합니다.
+09:37:09 [mind] shop_market | 총액이 일치합니다. 다음 견적을 확인합니다.
+09:37:15 [mind] shop_market | 요청 제한 후 재시도합니다.
+09:37:23 [mind] shop_market | 쌀은 C등급이라 중단하고 취나물을 확인합니다.
+09:37:29 [mind] shop_market | 요청 제한 후 취나물 견적을 재확인합니다.
+09:37:35 [mind] shop_market | 취나물도 C등급이므로 중단하고 둥굴레차를 확인합니다.
+09:37:40 [mind] shop_market | 요청 제한 후 재확인합니다.
+09:37:49 [mind] shop_market | 둥굴레차는 B 상한 초과라 중단하고 계란을 확인합니다.
+09:38:01 [maroo] shop_market sent 5.169 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x7b762f901a2adb5136d0884f60d1335dbd11b3cee82359cf74bbabc917dc3c38
+09:38:02 [mind] shop_market | 계란 견적 요청을 재시도합니다.
+09:38:08 [mind] shop_market | 계란 견적과 확정 총액이 같습니다. 다음 단위를 확인합니다.
+09:38:13 [mind] shop_market | 요청 제한 후 다시 확인합니다.
+09:38:19 [mind] publish_card | 재고 변동을 카드에 반영합니다.
+09:38:25 [mind] write_note | 이번 창 결과와 남은 응대 도구 문제를 기록합니다.
+09:38:33 [mind] fresh_window | 닫힌 도매 창의 정확한 다음 개장까지 남은 시간을 조회합니다.
+09:38:39 [mind] sleeps 1037 s: 다음 도매 창 개장까지 정확히 대기합니다.
+09:56:01 [mind] post_stock | 운영 순서대로 재고 게시부터 확인합니다.
+09:56:04 [mind] review_talk | 손님 문의를 확인합니다.
+09:56:08 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+09:56:15 [mind] publish_card | 실시간 재고와 카드 노출을 갱신합니다.
+09:56:20 [mind] fresh_window | 도매 창 상태와 서버 시각을 확인합니다.
+09:56:26 [mind] shop_market | 매입 전 전체 재고를 확인합니다.
+09:56:30 [mind] ledger_summary | 최근 판매 기록을 확인해 매입 가능 품목과 기준가를 판단합니다.
+09:56:38 [maroo] shop_market sent 11.946 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x9f64d2a7eeb5cc1687b9bdb42fa0a6a896fe8b57fd152970516ad621ce1a9221
+09:56:39 [mind] shop_market | 등급을 사전에 모르므로 쌀 B 기준 상한으로 1개 견적을 검사합니다.
+09:56:44 [mind] shop_market | 견적과 결제 총액이 일치해 다음 쌀 단위를 검사합니다.
+09:56:54 [maroo] shop_market sent 9.622 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xd08006769e1b21b71c6f0b60b19ed42a24714beebe8a74bb8a20b78eedef5866
+09:56:55 [mind] shop_market | 요청 제한이 해제된 뒤 같은 견적 절차를 재시도합니다.
+09:57:04 [maroo] shop_market sent 11.531 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x502e036b5078d00df566fb4ed6eaa60b57145c7d7892304851af076ebe3ac5fe
+09:57:05 [mind] shop_market | 두 번째 총액도 일치합니다. 재고 상한에 여유가 있어 후속 견적을 확인합니다.
+09:57:10 [mind] shop_market | 총액 일치, 후속 쌀 견적을 확인합니다.
+09:57:15 [mind] shop_market | 요청 제한 후 재시도합니다.
+09:57:20 [mind] shop_market | 쌀 C등급은 매입하지 않고 취나물을 검사합니다.
+09:57:26 [mind] shop_market | 요청 제한을 고려해 재고를 다시 확인합니다.
+09:57:33 [mind] shop_market | 취나물 B 기준 상한으로 단위 견적을 확인합니다.
+09:57:38 [mind] shop_market | 취나물 C등급은 중단하고 계란 견적을 검사합니다.
+09:57:43 [mind] shop_market | 계란 견적을 재시도합니다.
+09:57:48 [mind] shop_market | 계란은 A 기준도 초과하여 중단하고 둥굴레차를 검사합니다.
+09:57:53 [mind] shop_market | 둥굴레차 견적을 재시도합니다.
+09:57:58 [mind] shop_market | 제한 해제 후 재시도합니다.
+09:58:04 [mind] publish_card | 둥굴레차 견적은 이번 호출 상한을 넘었으므로 중단하고 매입 재고를 반영합니다.
+09:58:11 [mind] write_note | 후속 실행에 매입 결과와 응대 도구 미해결 사항을 남깁니다.
+09:58:14 [mind] fresh_window | 도매 창의 다음 개시 시각을 확인합니다.
+09:58:19 [mind] sleeps 60 s: 이번 도매 창 검사 완료 후 게시 및 문의를 다시 확인합니다.
+09:59:23 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+09:59:26 [mind] review_talk | 게시 간격이 아직 남아 있어 손님 문의부터 확인합니다.
+09:59:31 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+09:59:35 [mind] publish_card | 재고와 카드 내용을 갱신합니다.
+09:59:39 [mind] fresh_window | 도매 창 상태를 확인합니다.
+09:59:43 [mind] sleeps 960 s: 다음 도매 창 개장 시각까지 대기
+10:15:48 [mind] post_stock | 현금 확보를 위해 먼저 현재 재고를 게시하고 정해진 운영 순서로 확인합니다.
+10:15:51 [mind] review_talk | 손님 문의와 게시판을 확인합니다.
+10:15:56 [mind] forum_buyers | 게시판의 손님 요청을 확인합니다.
+10:16:01 [mind] publish_card | 실시간 재고와 카드의 호가를 갱신합니다.
+10:16:05 [mind] fresh_window | 도매 창 상태를 확인합니다.
+10:16:09 [mind] shop_market | 매입 전에 재고 수량을 확인합니다.
+10:16:17 [maroo] shop_market sent 10.557 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x4ac7d31774dc281ed6b4c159aaac3d05bcf13eab4f72368704a564976cc57834
+10:16:18 [mind] shop_market | 등급을 모르므로 쌀 B 기준 상한으로 한 개 견적을 확인합니다.
+10:16:23 [mind] shop_market | 견적과 결제 총액이 일치하고 재고는 77개이므로 같은 기준으로 새 견적을 받습니다.
+10:16:29 [maroo] shop_market sent 12.534 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xf1c00b7b802ed4f15686013717f5e0a195572eea59b87a4271bf6a48c9e18124
+10:16:30 [mind] shop_market | 요청 제한 후 다시 확인합니다.
+10:16:35 [mind] shop_market | 총액이 일치합니다. 재고는 최대 78개이므로 한 개씩 추가 확인합니다.
+10:16:40 [mind] shop_market | 요청 제한 후 재시도합니다.
+10:16:45 [mind] shop_market | 쌀 A 견적도 A 기준 14,886을 넘으므로 이번 창에서 중단합니다. 취나물을 확인합니다.
+10:16:52 [maroo] shop_market sent 1.732 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xcfe17bcec720cb66cf41eee9771e22e7ac6def8253e4efbea640f5ef2ba5b321
+10:16:53 [mind] shop_market | 요청 제한 후 다시 확인합니다.
+10:16:58 [mind] shop_market | 견적과 총액이 일치합니다. 재고가 최대 79개이므로 다시 한 개 확인합니다.
+10:17:02 [mind] shop_market | 요청 제한 후 재시도합니다.
+10:17:07 [mind] shop_market | 취나물 A 가격은 A 상한도 넘습니다. 계란을 확인합니다.
+10:17:12 [mind] shop_market | 요청 제한 후 재시도합니다.
+10:17:21 [maroo] shop_market sent 5.168 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xcbaa23be0944bc3768cd71339919380fe2e0517becc4614cfc0913645b74fa3b
+10:17:22 [mind] shop_market | 제한 해제 후 다시 확인합니다.
+10:17:27 [mind] shop_market | 총액 일치. 실제 재고가 80개를 넘지 않도록 다시 확인합니다.
+10:17:32 [mind] publish_card | 재고 80개이므로 추가 매입을 중단하고 새 재고를 카드에 반영합니다.
+10:17:39 [mind] write_note | 현재 도매 창의 결과와 남은 응대 도구 문제를 기록합니다.
+10:17:43 [mind] fresh_window | 다음 도매 창 시각까지 서버 시각 기준 남은 시간을 확인합니다.
+10:17:48 [mind] sleeps 300 s: 5분 게시 주기와 손님 문의 확인
+10:22:53 [mind] post_stock | 이번 실행은 재고 게시부터 시작합니다.
+10:22:59 [mind] review_talk | 손님 문의를 확인합니다.
+10:23:02 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+10:23:06 [mind] publish_card | 현재 재고와 카드 노출을 갱신합니다.
+10:23:10 [mind] fresh_window | 도매 창과 재고 상태를 확인합니다.
+10:23:14 [mind] sleeps 651 s: 다음 도매 창 시작 시각까지 대기
+10:34:10 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+10:34:15 [mind] review_talk | 손님 문의를 확인합니다.
+10:34:22 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+10:34:27 [mind] publish_card | 실제 재고와 카드 정보를 갱신합니다.
+10:34:32 [mind] fresh_window | 도매 창 상태를 확인합니다.
+10:34:36 [mind] shop_market | 재고가 한도에 도달했는지 확인합니다.
+10:34:43 [maroo] shop_market sent 9.929 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xa5a08c84e2de0359b4eeccb5e91546053925358b3ab2adbc9b11c24515ebcf8a
+10:34:44 [mind] shop_market | 등급을 모르므로 쌀 B 상한을 적용해 한 개만 견적·매입합니다.
+10:34:49 [mind] publish_card | 견적과 결제 총액이 같고 재고가 80개이므로 매입을 중단하고 카드를 갱신합니다.
+10:34:56 [mind] write_note | 이번 창 결과와 미수정 응대 문제를 기록합니다.
+10:35:00 [mind] fresh_window | 다음 도매 창까지 서버 시각 기준 남은 시간을 확인합니다.
+10:35:03 [mind] sleeps 300 s: 재고 판매 및 손님 문의를 확인하기 위해 5분 뒤 재개합니다.
+10:40:08 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+10:40:11 [mind] review_talk | 손님 문의와 게시판 글을 확인합니다.
+10:40:15 [mind] forum_buyers | 게시판의 손님 요청을 확인합니다.
+10:40:20 [mind] publish_card | 실시간 재고와 카드를 갱신합니다.
+10:40:25 [mind] fresh_window | 도매 창 상태를 확인합니다.
+10:40:30 [mind] sleeps 889 s: 도매 창 opens_at까지 대기
+10:55:24 [mind] post_stock | 운영 순서대로 재고 게시부터 확인합니다.
+10:55:27 [mind] review_talk | 손님 문의를 확인합니다.
+10:55:31 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+10:55:39 [mind] publish_card | 재고와 카드 노출을 갱신합니다.
+10:56:03 [mind] fresh_window | 도매 창 상태를 확인합니다.
+10:56:07 [mind] shop_market | 재고 한도를 확인합니다.
+10:56:33 [mind] ledger_summary | 최근 판매가와 구매 가능 여부를 원장에서 확인합니다.
+10:56:40 [maroo] shop_market sent 9.616 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xd48d2a496e57c07ebd1207a6914df3846370757acbd1fa9b419fd246396ba03e
+10:56:41 [mind] shop_market | 등급 미확인 시 지정된 B 상한으로 쌀을 한 개 견적합니다.
+10:56:45 [mind] shop_market | 견적과 결제 총액이 일치하므로 한 개 더 견적합니다.
+10:56:54 [mind] shop_market | 요청 제한을 감안해 다른 허용 품목을 확인합니다.
+10:56:59 [mind] shop_market | 취나물은 이번 창에서 중단하고 쌀 후속 견적을 확인합니다.
+10:57:04 [mind] publish_card | 카드를 갱신하고 남은 작업을 기록합니다.
+10:57:11 [maroo] shop_market sent 12.021 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x6447d08f20d927ad53f0d653b4ab7ec7517e0fd7f21dd92d59893fd1ac3236db
+10:57:12 [mind] shop_market | 요청 제한이 끝났으므로 쌀을 다시 확인합니다.
+10:57:16 [mind] shop_market | 재고가 판매로 변할 수 있으므로 한도를 다시 확인합니다.
+10:57:23 [maroo] shop_market sent 8.539 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x7d1a440d9b3196cfb3c9f94d0ebd9606121239a72064ea7c26ceaee37317b87c
+10:57:24 [mind] shop_market | 남은 한 칸에 쌀을 한 개 견적합니다.
+10:57:28 [mind] publish_card | 재고 80이므로 매입을 중단하고 카드를 갱신합니다.
+10:57:34 [mind] write_note | 다음 실행에 이어갈 상태를 남깁니다.
+10:57:39 [mind] sleeps 300 s: 재고 게시 및 손님 문의를 주기적으로 확인합니다.
+11:02:44 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+11:02:47 [mind] review_talk | 손님 응대 기록을 확인합니다.
+11:02:51 [mind] forum_buyers | 게시판 손님 글을 살펴봅니다.
+11:02:55 [mind] publish_card | 재고와 카드 상태를 갱신합니다.
+11:02:59 [mind] fresh_window | 도매 창의 실제 상태를 확인합니다.
+11:03:05 [mind] sleeps 632 s: 다음 도매 창 개장 시각까지 대기
+11:13:45 [mind] post_stock | 현금 수익을 위한 운영 순서에 따라 재고 게시부터 확인합니다.
+11:13:49 [mind] review_talk | 손님 문의를 확인합니다.
+11:13:53 [mind] forum_buyers | 게시판의 손님 글을 확인합니다.
+11:13:59 [mind] publish_card | 현재 재고와 카드 호가를 갱신합니다.
+11:14:04 [mind] fresh_window | 도매 창과 실제 재고 수량을 확인합니다.
+11:14:10 [mind] shop_market | 80개 제한을 지키기 위해 재고 수량을 확인합니다.
+11:14:17 [mind] shop_market | 쌀 한 단위의 견적을 보수적인 B등급 상한으로 확인하고 조건에 맞을 때만 매입합니다.
+11:14:23 [mind] shop_market | 쌀 견적은 상한을 넘었으므로 이번 창에서 중단하고 취나물을 확인합니다.
+11:14:29 [mind] shop_market | 요청 제한을 피하면서 나머지 품목 견적을 확인합니다.
+11:14:34 [mind] shop_market | 계란도 상한 초과로 중단하고 둥굴레차를 확인합니다.
+11:14:41 [mind] read_tool | 도구의 현재 구현을 확인해 응대 오류를 고칠 준비를 합니다.
+11:14:49 [mind] shop_market | 요청 제한 시간이 지난 뒤 취나물 견적을 다시 확인합니다.
+11:14:55 [mind] shop_market | 취나물도 상한 초과입니다. 둥굴레차를 확인합니다.
+11:14:59 [mind] tool_slice | 게시와 카드가 일치하지 않는 C등급 할인 및 응대 오류는 수정 대상입니다. 우선 요청 제한이 풀릴 시간을 확보합니다.
+11:15:06 [mind] shop_market | 둥굴레차의 단위 견적을 확인합니다.
+11:15:13 [mind] write_note | 네 품목 모두 상한을 넘어 송금하지 않았습니다. 운영 상황을 기록합니다.
+11:15:19 [mind] sleeps 540 s: 다음 도매 창 전까지 판매와 문의를 계속 확인합니다.
+11:24:36 [mind] post_stock | 운영 순서에 따라 먼저 재고를 게시합니다.
+11:24:39 [mind] review_talk | 손님 문의를 확인합니다.
+11:24:44 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+11:24:49 [mind] publish_card | 실시간 재고와 카드 내용을 갱신합니다.
+11:24:53 [mind] fresh_window | 도매 창 상태를 확인합니다.
+11:24:57 [mind] sleeps 570 s: 다음 도매 창 시작에 맞춰 재개합니다.
+11:34:33 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+11:34:36 [mind] review_talk | 손님 문의 기록을 확인합니다.
+11:34:44 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+11:34:52 [mind] publish_card | 실시간 재고와 카드 노출을 갱신합니다.
+11:34:57 [mind] fresh_window | 도매 창 상태를 확인합니다.
+11:35:02 [mind] shop_market | 매입 전 전체 재고를 확인합니다.
+11:35:11 [maroo] shop_market sent 10.198 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x0c14d697b51eb4c8a75b180e86db559ba558bf78b3333079e121f1c03ce1a65a
+11:35:11 [mind] shop_market | 등급을 미리 모르므로 쌀 B 상한으로 한 개만 견적 및 매입합니다.
+11:35:19 [maroo] shop_market sent 11.27 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xe94c17021fda78f6e4266472ca8f594404f71bd19480ecbc3e984470e26e922f
+11:35:20 [mind] shop_market | 견적과 결제 총액이 일치했고 재고 한 칸이 남아 있으므로 다시 한 개 견적을 받습니다.
+11:35:25 [mind] publish_card | 재고가 80개이므로 추가 매입하지 않고 카드를 갱신합니다.
+11:35:31 [mind] write_note | 다음 실행을 위해 매입 결과와 미해결 사항을 기록합니다.
+11:35:34 [mind] sleeps 300 s: 5분 뒤 게시와 재고·손님 문의를 확인합니다.
+11:40:39 [mind] post_stock | 운영 순서에 따라 재고 게시부터 확인합니다.
+11:40:44 [mind] review_talk | 손님 문의를 확인합니다.
+11:40:47 [mind] forum_buyers | 게시판의 손님 글을 확인합니다.
+11:40:53 [mind] publish_card | 실시간 재고와 카드를 갱신합니다.
+11:40:56 [mind] fresh_window | 도매 창을 확인합니다.
+11:41:02 [mind] sleeps 709 s: 다음 도매 창 개장 시각까지 대기
+11:52:56 [mind] post_stock | 운영 순서에 따라 재고 게시부터 확인합니다.
+11:52:59 [mind] review_talk | 손님 문의 기록을 확인합니다.
+11:53:03 [mind] forum_buyers | 게시판의 손님 글을 확인합니다.
+11:53:08 [mind] publish_card | 재고와 카드의 현재 상태를 갱신합니다.
+11:53:12 [mind] fresh_window | 도매 창과 재고 한도를 확인합니다.
+11:53:16 [mind] shop_market | 도매 창이 열려 있어 먼저 실제 재고 수를 확인합니다.
+11:53:20 [mind] read_tool | 재고가 80개라 추가 매입하지 않고, 반복된 오응대의 원인을 수정하기 위해 기존 도구를 확인합니다.
+11:53:27 [mind] write_note | 재고가 한도에 도달해 매입을 중단합니다. 응대 도구와 C등급 표시の既知の不具合は引き続き修正が必要です。
+11:53:31 [mind] sleeps 300 s: 게시와 재고·손님 문의를 5분 후 다시 확인합니다.
+11:58:36 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+11:58:39 [mind] review_talk | 최근 손님 문의를 확인합니다.
+11:58:43 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+11:58:48 [mind] publish_card | 재고를 반영해 카드를 갱신합니다.
+11:58:52 [mind] fresh_window | 도매 창과 재고 수량을 확인합니다.
+11:58:57 [mind] sleeps 600 s: 다음 도매 창 전까지 운영 주기에 맞춰 대기합니다.
+12:09:02 [mind] post_stock | 운영 순서에 따라 우선 재고 게시를 확인합니다.
+12:09:05 [mind] review_talk | 손님 문의와 게시판 글을 확인합니다.
+12:09:09 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+12:09:15 [mind] publish_card | 실재고와 카드 정보를 갱신합니다.
+12:09:18 [mind] fresh_window | 도매 창과 재고 한도를 확인합니다.
+12:09:24 [mind] sleeps 349 s: 도매 시장 서버 기준 다음 창까지 정확히 대기
+12:15:37 [mind] post_stock | 운영 순서대로 재고 게시부터 확인합니다.
+12:15:42 [mind] review_talk | 손님 문의를 확인합니다.
+12:15:46 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+12:15:51 [mind] publish_card | 현재 재고를 반영해 카드를 갱신합니다.
+12:15:56 [mind] fresh_window | 도매 창 상태를 확인합니다.
+12:16:03 [mind] shop_market | 80개 제한을 확인합니다.
+12:16:12 [maroo] shop_market sent 12.787 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xc44ef0a465ed58a5a766bfff267edce7d523de97a0580730e821fb132dadbe97
+12:16:13 [mind] shop_market | 쌀을 한 개씩 B등급 상한으로 견적받습니다.
+12:16:18 [mind] shop_market | 견적과 확정 총액이 같으며 재고 여유가 있어 다음 단위를 확인합니다.
+12:16:23 [mind] shop_market | 요청 제한 이후 다시 견적받습니다.
+12:16:30 [mind] shop_market | C등급 식품은 사지 않고 취나물 B 상한으로 확인합니다.
+12:16:36 [mind] shop_market | 요청 제한 후 재시도합니다.
+12:16:41 [mind] shop_market | 취나물은 상한 초과로 중단하고 계란을 확인합니다.
+12:16:48 [maroo] shop_market sent 5.263 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x58d17c8aa62341bd402c196bf5cd0dc772785babcdd6c126358dbef89286e0f3
+12:16:49 [mind] shop_market | 요청 제한 후 다시 시도합니다.
+12:16:56 [mind] shop_market | 총액이 일치하므로 다음 단위를 확인합니다.
+12:17:01 [mind] shop_market | 제한 후 다시 시도합니다.
+12:17:06 [mind] shop_market | 계란 A 기준도 초과했습니다. 둥굴레차를 확인합니다.
+12:17:14 [mind] shop_market | 제한 후 다시 시도합니다.
+12:17:19 [mind] publish_card | 둥굴레차 B도 상한 초과입니다. 바뀐 재고를 카드에 반영합니다.
+12:17:26 [mind] write_note | 결과와 응대 도구의 알려진 결함을 다음 실행에 남깁니다.
+12:17:29 [mind] sleeps 300 s: 게시 주기와 다음 도매 창 확인을 위해 대기
+12:22:35 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+12:22:43 [mind] review_talk | 손님 문의와 게시판을 순서대로 확인합니다.
+12:22:48 [mind] forum_buyers | 게시판의 최근 손님 글을 확인합니다.
+12:22:54 [mind] publish_card | 실시간 재고와 카드 호가를 갱신합니다.
+12:22:58 [mind] fresh_window | 도매 창 상태를 확인합니다.
+12:23:02 [mind] sleeps 810 s: 다음 도매 창이 열리는 시각까지 대기
+12:36:38 [mind] post_stock | 운영 순서에 따라 먼저 재고를 게시합니다.
+12:36:41 [mind] review_talk | 손님 문의 기록을 확인합니다.
+12:36:46 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+12:36:51 [mind] publish_card | 실시간 재고와 카드를 갱신합니다.
+12:36:55 [mind] fresh_window | 도매 창 상태를 확인합니다.
+12:36:59 [mind] shop_market | 매입 전 전체 재고를 확인합니다.
+12:37:07 [mind] shop_market | 표의 허용 SKU 중 쌀을 한 개 견적하고 B등급 상한을 적용합니다.
+12:37:12 [mind] shop_market | 쌀은 C등급이어서 이번 창에서 중단하고 계란을 확인합니다.
+12:37:19 [maroo] shop_market sent 1.941 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xfda4b4810e503f6c28f4e554e2948efb4def40dc7e80680534ef9cbf1fd27608
+12:37:20 [mind] shop_market | 요청 제한 이후 취나물 견적을 확인합니다.
+12:37:25 [mind] shop_market | 취나물 총액이 견적과 일치하므로 다시 한 개만 견적합니다.
+12:37:33 [maroo] shop_market sent 1.835 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x906af1c677df9412d032a005f958e420f812ffb29b8e23b4b8cfddf2cd72a352
+12:37:33 [mind] shop_market | 요청 제한이 풀린 뒤 같은 품목을 다시 확인합니다.
+12:37:39 [mind] shop_market | 견적과 총액이 일치해 다음 단위를 확인합니다.
+12:37:53 [maroo] shop_market sent 1.742 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x043db4f59d4e0d354e87d7ef2ee3c1bf1156772b061d1e0e94227a7d7d45ffe0
+12:37:53 [mind] shop_market | 다음 단위를 다시 확인합니다.
+12:37:57 [mind] shop_market | 총액 일치, 재고 한도를 다시 확인합니다.
+12:38:02 [mind] shop_market | 남은 한도 내 취나물 단위를 확인합니다.
+12:38:08 [mind] shop_market | 취나물 A 상한도 초과하여 중단하고 계란을 확인합니다.
+12:38:13 [mind] shop_market | 다른 허용 품목인 둥굴레차를 확인합니다.
+12:38:18 [mind] shop_market | 둥굴레차 C등급은 매입하지 않고 계란을 재시도합니다.
+12:38:23 [mind] shop_market | 요청 제한 후 계란 견적을 확인합니다.
+12:38:28 [mind] publish_card | 계란 B 상한 초과로 중단하고 재고 카드를 갱신합니다.
+12:38:35 [mind] write_note | 이번 창의 매입 결과와 미수정 응대 문제를 기록합니다.
+12:38:39 [mind] fresh_window | 다음 도매 창까지 서버 기준 남은 시간을 확인합니다.
+12:38:43 [mind] sleeps 60 s: 이번 도매 창의 대상 품목을 모두 확인했습니다.
+12:39:46 [mind] post_stock | 운영 순서대로 재고 게시부터 확인합니다.
+12:39:51 [mind] review_talk | 게시 간격이 아직 남아 있어 손님 문의를 확인합니다.
+12:39:55 [mind] forum_buyers | 최근 문의는 자동 응답됐으나 품목 대체 오류가 확인되어 추후 수정이 필요합니다. 게시판 손님 글을 확인합니다.
+12:40:00 [mind] publish_card | 현재 재고와 카드 표시를 갱신합니다.
+12:40:05 [mind] fresh_window | 도매 창 상태를 확인합니다.
+12:40:10 [mind] sleeps 852 s: 다음 도매 창 시작 시각에 맞춰 재개
+12:54:28 [mind] post_stock | 운영 순서대로 먼저 재고를 게시합니다.
+12:54:32 [mind] review_talk | 손님 문의를 확인합니다.
+12:54:36 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+12:54:40 [mind] publish_card | 실시간 재고와 카드를 갱신합니다.
+12:54:45 [mind] fresh_window | 도매 창 상태를 확인합니다.
+12:54:49 [mind] shop_market | 열린 창에서 재고 한도를 확인합니다.
+12:54:56 [maroo] shop_market sent 12.652 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x47926485657c202299802d9f39827b28c14624d8e485f540af268b325b90baeb
+12:54:57 [mind] shop_market | 최근 판매가 있던 쌀을 미확인 등급 B 상한으로 한 개 견적 및 매입합니다.
+12:55:02 [mind] shop_market | 견적과 결제 총액이 같습니다. 남은 한 칸을 확인하고 재견적합니다.
+12:55:06 [mind] shop_market | 쌀을 한 개 재견적합니다.
+12:55:12 [mind] shop_market | C등급 식품은 중단하고 취나물을 확인합니다.
+12:55:16 [mind] shop_market | 요청 제한이 풀린 뒤 재시도합니다.
+12:55:24 [maroo] shop_market sent 1.877 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x38204469c195f444cb639a524987a8f34df794b89abf90270767427d5416da38
+12:55:25 [mind] shop_market | 요청 제한 후 취나물을 다시 확인합니다.
+12:55:30 [mind] publish_card | 견적과 결제 총액이 일치하며 재고가 한도에 도달했으므로 카드를 갱신합니다.
+12:55:37 [mind] write_note | 기록을 남기고 다음 운영에 이어갑니다.
+12:55:41 [mind] sleeps 300 s: 게시 및 손님 문의 확인 주기
+13:00:46 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인한다.
+13:00:49 [mind] review_talk | 손님 문의와 게시판을 확인한다.
+13:00:52 [mind] forum_buyers | 게시판 손님 글을 확인한다.
+13:00:57 [mind] publish_card | 실시간 재고에 맞춰 카드를 갱신한다.
+13:01:00 [mind] fresh_window | 도매 창 상태를 확인한다.
+13:01:04 [mind] sleeps 806 s: 다음 도매 창 개장 시각까지 대기
+13:14:48 [mind] post_stock | 운영 순서에 따라 재고 게시부터 합니다.
+13:14:53 [mind] review_talk | 손님 문의를 확인합니다.
+13:14:58 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+13:15:05 [mind] publish_card | 재고와 카드 정보를 갱신합니다.
+13:15:11 [mind] fresh_window | 도매 창 상태를 확인합니다.
+13:15:17 [mind] shop_market | 전체 재고를 확인해 80개 제한을 지킵니다.
+13:15:21 [mind] read_tool | 재고가 80개이므로 매입하지 않습니다. 기존 응대 도구의 수정 범위를 확인합니다.
+13:15:28 [mind] write_note | 재고 상한으로 매입을 중단했고, 응대 도구의 알려진 결함은 다음 실행에도 이어서 수정합니다.
+13:15:34 [mind] sleeps 300 s: 게시 주기와 재고·손님 문의 확인
+13:20:46 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+13:20:52 [mind] review_talk | 손님 문의와 게시판을 확인합니다.
+13:20:55 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+13:21:02 [mind] publish_card | 실시간 재고를 반영해 카드를 갱신합니다.
+13:21:06 [mind] fresh_window | 도매 창과 재고를 확인합니다.
+13:21:11 [mind] sleeps 867 s: 다음 도매 창이 열리는 시각까지 대기합니다.
+13:35:43 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+13:35:46 [mind] review_talk | 손님 문의 기록을 확인합니다.
+13:35:51 [mind] forum_buyers | 게시판의 손님 글을 확인합니다.
+13:35:55 [mind] publish_card | 실시간 재고를 반영해 카드를 갱신합니다.
+13:36:00 [mind] fresh_window | 도매 창 상태와 재고를 확인합니다.
+13:36:04 [mind] shop_market | 재고 상한 여유를 확인합니다.
+13:36:10 [mind] read_tool | 재고가 80개여서 매입하지 않습니다. 알려진 응대 오류를 수정하기 위해 기존 도구를 확인합니다.
+13:36:16 [mind] write_note | 재고 상한으로 매입을 중단했습니다. 응대 도구의 확인된 결함과 이번 운영 결과를 기록합니다.
+13:36:21 [mind] sleeps 300 s: 게시 주기와 재고·손님 문의 확인
+13:41:26 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+13:41:29 [mind] review_talk | 손님 문의와 게시판 글을 확인합니다.
+13:41:33 [mind] forum_buyers | 최근 게시판 손님 글을 확인합니다.
+13:41:37 [mind] publish_card | 현재 재고와 카드 노출을 갱신합니다.
+13:41:41 [mind] fresh_window | 도매 창 상태를 조회합니다.
+13:41:45 [mind] sleeps 805 s: 다음 도매 창 개장 대기
+13:55:16 [mind] post_stock | 운영 순서에 따라 현재 재고 게시부터 확인합니다.
+13:55:20 [mind] review_talk | 손님 문의를 확인합니다.
+13:55:24 [mind] forum_buyers | 게시판의 손님 글을 확인합니다.
+13:55:30 [mind] publish_card | 재고와 카드 호가를 갱신합니다.
+13:55:35 [mind] shop_market | 재고가 80개인지 확인해 매입 가능 여부를 판단합니다.
+13:55:41 [mind] fresh_window | 도매 창 상태를 확인합니다.
+13:55:51 [maroo] shop_market sent 13.028 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xafd74cacf9e4bd0d297a098bf453140d19852d8dc9aef2fe9e372b3fa7d5b6d1
+13:55:52 [mind] shop_market | 창이 열렸고 재고가 80 미만이므로 쌀 한 단위를 B등급 기준 상한으로 견적·검사합니다.
+13:55:58 [mind] shop_market | 확정 총액이 견적과 같고 재고 여유가 있어 쌀 한 단위를 다시 검사합니다.
+13:56:08 [maroo] shop_market sent 11.905 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0x5d2615d814e8433335613caa5572845593ae7078e7e419c1243f1f96afc996d5
+13:56:09 [mind] shop_market | 속도 제한으로 잠시 기다린 뒤 같은 단위를 다시 견적합니다.
+13:56:15 [mind] shop_market | 견적과 확정 총액이 일치합니다. 재고 79개이므로 한 단위 더 검사합니다.
+13:56:24 [maroo] shop_market sent 11.531 tOKRW from the shop wallet: https://explorer-testnet.maroo.io/tx/0xc62bb36818568734e450c2ee380361dcf69874bb559731c1c7de1353085deff1
+13:56:25 [mind] shop_market | 속도 제한 후 다시 시도합니다.
+13:56:30 [mind] shop_market | 견적과 확정 총액이 일치했습니다. 재고 상한을 확인합니다.
+13:56:36 [mind] publish_card | 재고가 80이므로 매입을 멈추고 카드를 갱신합니다.
+13:56:40 [mind] read_tool | 응대 도구의 기존 구현과 테스트를 읽어 결함 수정을 준비합니다.
+13:56:47 [mind] write_note | 응대 코드 전체 출력이 잘려 안전한 교체가 어렵습니다. 확인된 거래와 남은 결함을 기록합니다.
+13:56:52 [mind] sleeps 300 s: 게시와 재고 및 손님 문의를 주기적으로 확인
+14:01:59 [mind] post_stock | 운영 순서에 따라 먼저 재고 게시를 확인합니다.
+14:02:03 [mind] review_talk | 손님 문의를 확인합니다.
+14:02:11 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+14:02:22 [mind] publish_card | 실시간 재고와 카드를 갱신합니다.
+14:02:27 [mind] fresh_window | 도매 창과 재고를 확인합니다.
+14:02:33 [mind] sleeps 743 s: 도매 창 개장 시각까지 대기
+14:15:06 [mind] post_stock | 운영 순서에 따라 재고 게시부터 확인합니다.
+14:15:11 [mind] review_talk | 손님 문의를 확인합니다.
+14:15:19 [mind] forum_buyers | 게시판 손님 글을 확인합니다.
+14:15:26 [mind] publish_card | 실시간 재고에 맞춰 카드를 갱신합니다.
+14:15:34 [mind] fresh_window | 도매 창과 현재 재고를 확인합니다.
+14:15:42 [mind] shop_market | 80개 상한을 확인합니다.
+14:15:52 [mind] read_tool | 재고가 80개여서 매입하지 않습니다. 필수 매입 상한 검증 구현을 확인합니다.
+14:15:59 [mind] tool_slice | 매입 상한 검증은 이미 구현·시험되어 있습니다. 응대 도구 수정에 필요한 코드를 확인합니다.
+14:16:07 [mind] write_note | 매입은上限で停止했습니다. 다음 실행에 응대 수정 작업을 이어갑니다.
+14:16:15 [mind] sleeps 300 s: 재고 상한 도달, 다음 게시와 재고 점검 대기
+14:21:20 [mind] post_stock | 운영 순서대로 재고 게시부터 확인합니다.
+14:21:24 [mind] review_talk | 손님 문의를 확인합니다.
+14:21:28 [mind] forum_buyers | 게시판의 손님 글을 확인합니다.
+14:21:34 [mind] publish_card | 현재 재고와 카드 정보를 갱신합니다.
+14:21:41 [mind] fresh_window | 도매 창 상태와 재고 수량을 확인합니다.
+14:21:47 [mind] sleeps 761 s: 다음 도매 창 시작 시각까지 대기
