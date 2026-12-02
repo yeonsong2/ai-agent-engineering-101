@@ -1,5 +1,5 @@
 name: shop_market
-description: 시장 조회 및 안전한 도매 매입. op=catalog|search|demand|restock|prices|inventory|buy; search에는 terms, buy에는 sku, qty.
+description: 시장 조회 및 총액 상한을 검증하는 안전한 단일 도매 매입. op=catalog|search|demand|restock|prices|inventory|inventory_search|inventory_count|buy; buy에는 sku, qty, max_cost.
 permission:
   network: [market.ourolabs.ai]
   identity: [shop]
@@ -8,5 +8,5 @@ permission:
   timeout: 60
 logic: logic.py
 test: test.py
-version: 4
-replaces: shop_market@3
+version: 8
+replaces: shop_market@7

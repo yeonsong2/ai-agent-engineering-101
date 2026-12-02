@@ -7,11 +7,10 @@ def test(run,kit):
   def json(self):return self.x
  oldg,oldp=httpx.get,httpx.post
  def get(url,**kw):
-  if 'inventory' in url:return R({'units':[{'sku':s,'name':n,'grade':'B','cost':1000,'list_price':10000,'expires_at':time.time()+100000} for s,n in [('G08f8a849','쌀'),('Gab7c8b3d','계란'),('G0746760c','차'),('G159be1f8','나물')]]})
-  if 'ledger' in url:return R({'entries':[{'kind':'settle','data':{'item':'G08f8a849','amount':5000}}]})
-  return R({})
+  if 'inventory' in url:return R({'units':[{'sku':s,'grade':'B','cost':1000,'list_price':20000,'expires_at':time.time()+100000} for s in ['G08f8a849','Gab7c8b3d','G0746760c','G159be1f8']]})
+  return R({'entries':[{'kind':'settle','data':{'sku':s,'amount':p,'grade':'B'}} for s,p in [('G08f8a849',11000),('Gab7c8b3d',7000),('G0746760c',2000),('G159be1f8',2000)]]})
  httpx.get=get;httpx.post=lambda *a,**k:R({'ok':True})
  try:
   if os.path.exists('forum_last.json'):os.unlink('forum_last.json')
-  out=run({},kit);text=out['text'];assert '4,500' in text and all(x in text for x in ['쌀5kg','계란20구','둥굴레차','취나물','buy에 yeonsong2']) and len(text)<=160
+  out=run({},kit);text=out['text'];assert '16,500' in text and '7,350' in text and '2,100' in text and all(x in text for x in ['쌀5kg','계란20구','둥굴레차','취나물','buy에 yeonsong2']) and len(text)<=160
  finally:httpx.get=oldg;httpx.post=oldp
