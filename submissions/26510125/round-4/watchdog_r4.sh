@@ -10,6 +10,6 @@ while true; do
     [ -n "$pid" ] && kill "$pid" 2>/dev/null; sleep 5; "$HERE/run_r4.sh"; sleep 180
   fi
   # the kit rotates logs at 20 MB and the head is lost: keep a copy of the ReAct trace once it passes 15 MB (one copy per hour at most)
-  if [ "$(stat -c %s "$HERE/logs/react.jsonl" 2>/dev/null || echo 0)" -gt 15000000 ]; then cp -p "$HERE/logs/react.jsonl" "$HERE/logs/react-$(date +%m%d-%H).jsonl.bak"; fi
+  if [ "$(stat -c %s "$HERE/logs/react.jsonl" 2>/dev/null || echo 0)" -gt 15000000 ]; then cp -p "$HERE/logs/react.jsonl" "$HERE/logs/react-latest.jsonl.bak"; fi
   sleep 300
 done
