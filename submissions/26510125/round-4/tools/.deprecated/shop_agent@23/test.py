@@ -1,4 +1,4 @@
 def test(run,kit):
-    assert run({'text':'없는 물건'},kit)['state']=='completed'
-    assert run({'text':'뭐 있어요?'},kit)['state']=='completed'
-    assert callable(run)
+ r=run({'text':'없는상품'},kit);assert '없음' in r['reply']
+ r=run({'text':'두부'},kit);assert r.get('data',{}).get('checkout_jwt') or '없음' in r['reply']
+ r=run({'text':'쌀 1000 크레딧'},kit);assert r.get('data',{}).get('price',0)>=1
