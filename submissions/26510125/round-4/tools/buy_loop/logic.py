@@ -28,11 +28,11 @@ def run(args,kit):
             if cost is None or cost>lim.get(g,-1):x['result']='too_expensive';rec(x);continue
             total=q.get('total',cost)
             if total is None:x['result']='price_mismatch';rec(x);break
-            now=time.time(); spent=0
+            spent=0
             try:
                 for line in open('logs/spend.jsonl',encoding='utf-8'):
                     z=json.loads(line)
-                    if now-float(z.get('ts',0))<=3600:spent+=int(z.get('total',0))
+                    if time.time()-float(z.get('ts',0))<=3600:spent+=int(z.get('total',0))
             except:pass
             if spent+int(total)>200000:x['result']='spend_cap';rec(x);break
             pay=q.get('pay') or {}; tx=kit.pay(pay['to'],int(pay['wei']),pay.get('data','0x'),role='shop')

@@ -1,0 +1,11 @@
+{
+ "tool": "shop_agent",
+ "version": 23,
+ "forged_at": 1796463738,
+ "kit": "v5.3",
+ "sha256": {
+  "permission.yml": "08a7911817d314bd3b2adf853a6823b8d5c79dc0bf32ba975b75d8d531c397ea",
+  "logic.py": "71608c6821883e97e7f61f5d2ae1fe4b8858c316bf1ced5f4d652948dcf34a1e",
+  "test.py": "b376f3fafe8bf91cf435658164b3f689f4eda166324f9490283d50b46ef3724f"
+ }
+}
