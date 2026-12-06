@@ -14,6 +14,7 @@ while true; do
       keep=$(cat "$HERE/kit.pid"); for p in $(ps -eo pid,ppid,cmd | grep 'agent_kit.p[y]' | awk '$2==1{print $1}'); do [ "$p" != "$keep" ] && kill "$p" && echo "$(date '+%F %T') keeper: killed duplicate kit $p"; done
     fi
     if ! ps -eo pid,cmd | grep -q 'breaker\.s[h]'; then (setsid nohup "$HERE/breaker.sh" >> "$HERE/logs/breaker.log" 2>&1 < /dev/null 9>&- &); echo "$(date '+%F %T') keeper: breaker re-armed"; fi
+    if ! ps -eo pid,cmd | grep -q 'sa_guard\.s[h]'; then (setsid nohup "$HERE/sa_guard.sh" >> "$HERE/logs/sa_guard.log" 2>&1 < /dev/null 9>&- &); echo "$(date '+%F %T') keeper: guard re-armed"; fi
   ) 9>/tmp/r4keeper.lock
   sleep 300
 done
