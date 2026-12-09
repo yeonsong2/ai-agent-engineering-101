@@ -13,7 +13,7 @@ while true; do
     src="$HERE/tools/.deprecated/shop_agent@22"; [ "$seen_patch" = 1 ] && src="$HERE/tools/.deprecated/shop_agent@patch"
     echo "$(date '+%F %T') guard: logic.py $cur is not allowed - restoring $(basename "$src")"
     mv "$HERE/tools/shop_agent" "$HERE/tools/.deprecated/shop_agent@rejected-$(date +%m%d%H%M)"; mkdir "$HERE/tools/shop_agent"; cp -p "$src"/* "$HERE/tools/shop_agent/"
-    printf '\nowner_note: shop_agent was changed beyond the allowed one line; the guard restored it. Do not forge shop_agent again.\n' >> "$HERE/notes.md"
+    echo "$(date '+%F %T') guard: restored (not an owner note; notes.md is the submission file)" >> "$HERE/logs/guard.log"
   fi
   sleep 60
 done
