@@ -1,57 +1,127 @@
 {
  "read_cards": {
-  "uses": 231,
+  "uses": 232,
   "fails": 0,
-  "last": 1796099470
+  "last": 1796917306
  },
  "shop_market": {
-  "uses": 4581,
+  "uses": 4593,
   "fails": 2,
-  "last": 1796448812
+  "last": 1796920648
  },
  "shop_agent": {
-  "uses": 1631,
-  "fails": 3,
-  "last": 1796653530
+  "uses": 1883,
+  "fails": 7,
+  "last": 1796920064
  },
  "publish_card": {
-  "uses": 1297,
-  "fails": 1,
-  "last": 1796653547
+  "uses": 1653,
+  "fails": 2,
+  "last": 1796923007
  },
  "review_talk": {
-  "uses": 986,
+  "uses": 1348,
   "fails": 1,
-  "last": 1796653513
+  "last": 1796922998
  },
  "post_stock": {
-  "uses": 1182,
-  "fails": 3,
-  "last": 1796653503
+  "uses": 1776,
+  "fails": 6,
+  "last": 1796922988
  },
  "ledger_summary": {
-  "uses": 47,
-  "fails": 0,
-  "last": 1796448796
+  "uses": 61,
+  "fails": 1,
+  "last": 1796915906
  },
  "tool_slice": {
-  "uses": 482,
-  "fails": 2,
-  "last": 1796581079
+  "uses": 516,
+  "fails": 3,
+  "last": 1796922663
  },
  "forum_buyers": {
-  "uses": 572,
-  "fails": 1,
-  "last": 1796653150
+  "uses": 753,
+  "fails": 2,
+  "last": 1796923002
  },
  "fresh_window": {
-  "uses": 1167,
+  "uses": 1690,
   "fails": 1,
-  "last": 1796653557
+  "last": 1796922993
  },
  "buy_loop": {
-  "uses": 664,
+  "uses": 1042,
   "fails": 0,
-  "last": 1796652993
+  "last": 1796914613
+ },
+ "patch_v22_once": {
+  "uses": 167,
+  "fails": 39,
+  "last": 1796901747
+ },
+ "patch_v22_once_check": {
+  "uses": 26,
+  "fails": 0,
+  "last": 1796914204
+ },
+ "patch_v22_exec": {
+  "uses": 16,
+  "fails": 16,
+  "last": 1796881518
+ },
+ "patch_v22_retry": {
+  "uses": 4,
+  "fails": 4,
+  "last": 1796855593
+ },
+ "patch_v22_guard": {
+  "uses": 1,
+  "fails": 0,
+  "last": 1796856648
+ },
+ "patch_v22_final": {
+  "uses": 63,
+  "fails": 0,
+  "last": 1796902628
+ },
+ "patch_v22_current": {
+  "uses": 23,
+  "fails": 0,
+  "last": 1796900482
+ },
+ "v22_patch_once_guarded": {
+  "uses": 12,
+  "fails": 0,
+  "last": 1796902656
+ },
+ "buy_loop_v9_quote_wait": {
+  "uses": 6,
+  "fails": 0,
+  "last": 1796903213
+ },
+ "patch_v22_one_line": {
+  "uses": 14,
+  "fails": 0,
+  "last": 1796904431
+ },
+ "buy_loop_v7_limits_exact": {
+  "uses": 7,
+  "fails": 5,
+  "last": 1796903628
+ },
+ "patch_v22_exact_once": {
+  "uses": 1,
+  "fails": 1,
+  "last": 1796897864
+ },
+ "run_v22_patch": {
+  "uses": 1,
+  "fails": 0,
+  "last": 1796898430
+ },
+ "buy_loop_v7_limits": {
+  "uses": 1,
+  "fails": 0,
+  "last": 1796900503
  }
 }

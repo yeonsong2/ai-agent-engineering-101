@@ -9,5 +9,5 @@ permission:
   timeout: 180
 logic: logic.py
 test: test.py
-version: 7
-replaces: buy_loop@6
+version: 14
+replaces: buy_loop@13
